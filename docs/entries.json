@@ -1,5 +1,113 @@
 [
   {
+    "id": "guid:letterboxd-watch-1606823566",
+    "guid": "letterboxd-watch-1606823566",
+    "username": "riotglasses",
+    "critic_tier": "secondary",
+    "creator_display_name": "jourdain searles",
+    "film_title": "Gail Daughtry and the Celebrity Sex Pass",
+    "film_year": 2026,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/riotglasses/film/gail-daughtry-and-the-celebrity-sex-pass/",
+    "watched_date": "2026-11-28",
+    "publication_date": "2026-11-28",
+    "rating": 3.5,
+    "liked": null,
+    "rewatch": false,
+    "review_text": null,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/5/3/4/0/8/1353408-gail-daughtry-and-the-celebrity-sex-pass-0-600-0-900-crop.jpg?v=cd9d330b88"
+  },
+  {
+    "id": "guid:letterboxd-watch-1606764090",
+    "guid": "letterboxd-watch-1606764090",
+    "username": "davidlsims",
+    "critic_tier": "secondary",
+    "creator_display_name": "David Sims",
+    "film_title": "The Liberation",
+    "film_year": 2026,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/davidlsims/film/the-liberation-2026/",
+    "watched_date": "2026-11-28",
+    "publication_date": "2026-11-28",
+    "rating": 3.0,
+    "liked": null,
+    "rewatch": false,
+    "review_text": null,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/1/7/0/8/0/2/1170802-the-liberation-2026-0-600-0-900-crop.jpg?v=6734b7f0c7"
+  },
+  {
+    "id": "guid:letterboxd-watch-1606677992",
+    "guid": "letterboxd-watch-1606677992",
+    "username": "riotglasses",
+    "critic_tier": "secondary",
+    "creator_display_name": "jourdain searles",
+    "film_title": "Elsinore",
+    "film_year": 2026,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/riotglasses/film/elsinore/",
+    "watched_date": "2026-11-28",
+    "publication_date": "2026-11-28",
+    "rating": null,
+    "liked": null,
+    "rewatch": false,
+    "review_text": null,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/6/7/5/9/6/1467596-elsinore-0-600-0-900-crop.jpg?v=858fb58a95"
+  },
+  {
+    "id": "guid:letterboxd-watch-1606570481",
+    "guid": "letterboxd-watch-1606570481",
+    "username": "riotglasses",
+    "critic_tier": "secondary",
+    "creator_display_name": "jourdain searles",
+    "film_title": "Carolina Caroline",
+    "film_year": 2025,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/riotglasses/film/carolina-caroline/",
+    "watched_date": "2026-11-28",
+    "publication_date": "2026-11-28",
+    "rating": 3.5,
+    "liked": null,
+    "rewatch": false,
+    "review_text": null,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/2/0/9/4/4/0/1209440-carolina-caroline-0-600-0-900-crop.jpg?v=c959b8da6d"
+  },
+  {
+    "id": "guid:letterboxd-review-1607085429",
+    "guid": "letterboxd-review-1607085429",
+    "username": "silentdawn",
+    "critic_tier": "secondary",
+    "creator_display_name": "SilentDawn",
+    "film_title": "Toomorrow",
+    "film_year": 1970,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/silentdawn/film/toomorrow/",
+    "watched_date": "2026-11-28",
+    "publication_date": "2026-11-28",
+    "rating": 3.5,
+    "liked": null,
+    "rewatch": false,
+    "review_text": "70\nA cosmic musical of university sit-ins, pop dynamics, alien transference, and sex comedy antics. Olivia Newton-John is absolutely adorable in this!",
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/9/5/5/0/5/95505-toomorrow-0-600-0-900-crop.jpg?v=81e9fc6da2"
+  },
+  {
+    "id": "guid:letterboxd-review-1606691368",
+    "guid": "letterboxd-review-1606691368",
+    "username": "bdgrabinski",
+    "critic_tier": "primary",
+    "creator_display_name": "BenDavid Grabinski",
+    "film_title": "Rob Lowe: The Outsider",
+    "film_year": 2026,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/bdgrabinski/film/rob-lowe-the-outsider/",
+    "watched_date": "2026-11-28",
+    "publication_date": "2026-11-28",
+    "rating": null,
+    "liked": null,
+    "rewatch": false,
+    "review_text": "Does this doc stop covering his career after 2002 or did I hallucinate?",
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/6/5/7/5/0/6/1657506-rob-lowe-the-outsider-0-600-0-900-crop.jpg?v=d80b37e51d"
+  },
+  {
     "id": "guid:letterboxd-watch-1606087921",
     "guid": "letterboxd-watch-1606087921",
     "username": "SeanFennessey",
@@ -68,7 +176,7 @@
     "rating": 5.0,
     "liked": null,
     "rewatch": true,
-    "review_text": "It\u2019s cool that the most \u201chopefully this doesn\u2019t awaken something in me\u2026\u201d movie of all time features so many beautiful shots of the 401.\n[\n35mm\n]",
+    "review_text": "It\u2019s cool that the most \u201chopefully this doesn\u2019t awaken something in me\u2026\u201d movie of all time features so many beautiful shots of the 401.\n[\n35mm\n]\nFull discussion on ep 228 of my podcast SLEAZOIDS\n.",
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/1/2/6/8/51268-crash-0-600-0-900-crop.jpg?v=b67a17e4ec"
   },
   {
@@ -196,6 +304,24 @@
     "rewatch": true,
     "review_text": "Eager for the sequel,\nMy Generative-AI Boyfriend Could Write That.",
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/3/2/0/5/43205-my-kid-could-paint-that-0-600-0-900-crop.jpg?v=79ae9fb71e"
+  },
+  {
+    "id": "guid:letterboxd-review-1601126322",
+    "guid": "letterboxd-review-1601126322",
+    "username": "thejoshl",
+    "critic_tier": "primary",
+    "creator_display_name": "Josh Lewis",
+    "film_title": "The Face Behind the Mask",
+    "film_year": 1941,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/thejoshl/film/the-face-behind-the-mask/1/",
+    "watched_date": "2026-11-23",
+    "publication_date": "2026-11-28",
+    "rating": 4.0,
+    "liked": null,
+    "rewatch": true,
+    "review_text": "Talked about in full alongside\nThe Man Who Knew Too Much\n(1934) on episode 461 of my genre and exploitation film podcast\nSLEAZOIDS\nwith special guest Meg Shields, you can\nlisten to the episode for free on Soundcloud by clicking here\n.\nYou can also listen to this episode (and all previous free episodes) over on\nApple Podcasts\nor\nSpotify\n.",
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/2/8/8/4/6/28846-the-face-behind-the-mask-0-600-0-900-crop.jpg?v=a3432d0f24"
   },
   {
     "id": "guid:letterboxd-watch-1605557579",
@@ -1112,7 +1238,7 @@
     "rating": 3.0,
     "liked": null,
     "rewatch": true,
-    "review_text": "Hitchcock himself viewed this one as a rougher, \u201camateur-ish\u201d blueprint for the thriller craftsmanship he would eventually realize into the slicker clockwork masterpieces his career is littered with, and I can't really disagree but there is something to be said about the thrill of witnessing someone in the process of figuring out what they were born to do. Even if a bit slight by his standards, this is still a lean and quick conspiracy/kidnapping thriller with plenty of teased out political anxieties (and other misc. ones like cults, dentists\u2014also scary!), ultimately built around getting to the bravura concert hall assassination attempt setpiece and the brutal for its time siege/shootout finale. The use of voyeuristic POV shots helplessly scanning the orchestra for the shooter, the musical piece itself and the cymbal crescendo disguising the gunshot, the close-up of the gun peaking through the curtain as the musicians grab the instruments signaling the climax\u2026 Such a great idea for a suspense sequence that you can see why he eventually remade it again at the height of his powers. Yet, as much as I prefer the Jimmy Stewart/Doris Day chemistry of the lead couple who discover the plot and have their child kidnapped to try and silence them, that film simply cannot improve on the decision to get Peter Lorre (one of the most unique faces/voices in Hollywood, who after shooting\nM\nwith Fritz Lang fled Nazi Germany and ended up sharing the screen with Humphrey Bogart in\nThe Maltese Falcon\nand\nCasablanca\na few years later!) as the slimy head of the conspiracy who spends the whole movie smoking, laughing and being generally menacing despite apparently not even knowing English yet. It\u2019s such a great performance and really pays off when his plans fall apart and he\u2019s forced to watch as everything around him descends into a montage of guns shattering glass and various cop/crook corpses piling the streets of London. I get why Hitchcock went in a less action-heavy direction with the remake (the detail of the mom being an Olympic sharpshooter, though kinda sick, is undeniably very silly) but part of me wishes he tried his hand at more large-scale shootouts like this.\nFull discussion coming soon on the podcast\n.",
+    "review_text": "Hitchcock himself viewed this one as a rougher, \u201camateur-ish\u201d blueprint for the thriller craftsmanship he would eventually realize into the slicker clockwork masterpieces his career is littered with, and I can't really disagree but there is something to be said about the thrill of witnessing someone in the process of figuring out what they were born to do. Even if a bit slight by his standards, this is still a lean and quick conspiracy/kidnapping thriller with plenty of teased out political anxieties (and other misc. ones like cults, dentists\u2014also scary!), ultimately built around getting to the bravura concert hall assassination attempt setpiece and the brutal for its time siege/shootout finale. The use of voyeuristic POV shots helplessly scanning the orchestra for the shooter, the musical piece itself and the cymbal crescendo disguising the gunshot, the close-up of the gun peaking through the curtain as the musicians grab the instruments signaling the climax\u2026 Such a great idea for a suspense sequence that you can see why he eventually remade it again at the height of his powers. Yet, as much as I prefer the Jimmy Stewart/Doris Day chemistry of the lead couple who discover the plot and have their child kidnapped to try and silence them, that film simply cannot improve on the decision to get Peter Lorre (one of the most unique faces/voices in Hollywood, who after shooting\nM\nwith Fritz Lang fled Nazi Germany and ended up sharing the screen with Humphrey Bogart in\nThe Maltese Falcon\nand\nCasablanca\na few years later!) as the slimy head of the conspiracy who spends the whole movie smoking, laughing and being generally menacing despite apparently not even knowing English yet. It\u2019s such a great performance and really pays off when his plans fall apart and he\u2019s forced to watch as everything around him descends into a montage of guns shattering glass and various cop/crook corpses piling the streets of London. I get why Hitchcock went in a less action-heavy direction with the remake (the detail of the mom being an Olympic sharpshooter, though kinda sick, is undeniably very silly) but part of me wishes he tried his hand at more large-scale shootouts like this.\nFull discussion on ep 461 of my podcast SLEAZOIDS\n.",
     "poster_url": "https://a.ltrbxd.com/resized/sm/upload/jv/0s/r5/wj/AvOa83nHSNJBpOPK0IJLz01r0c6-0-600-0-900-crop.jpg?v=c7638859d6"
   },
   {
@@ -3326,7 +3452,7 @@
     "rating": 4.0,
     "liked": null,
     "rewatch": true,
-    "review_text": "Talked about in full alongside\nBorn to Kill\n(1947) on episode 459 of my genre and exploitation film podcast\nSLEAZOIDS\nwith special guest Will Sloan, you can\nlisten to the episode for free on Soundcloud by clicking here\n.\nYou can also listen to this episode (and all previous free episodes) over on\nApple Podcasts\nor\nSpotify\n.",
+    "review_text": "Talked about in full alongside\nBorn to Kill\n(1947) on episode 459 of my genre and exploitation film podcast\nSLEAZOIDS\nwith special guest Megan Abbott, you can\nlisten to the episode for free on Soundcloud by clicking here\n.\nYou can also listen to this episode (and all previous free episodes) over on\nApple Podcasts\nor\nSpotify\n.",
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/3/5/5/3/2/35532-raw-deal-0-600-0-900-crop.jpg?v=9da5acd623"
   },
   {
@@ -47336,7 +47462,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "All of a Sudden\nEverytime\nThe Odyssey\nYou Can See Everything\n28 Years Later: The Bone Temple\nChronovisor\nArtificial\nClub Kid\nFatherland\nBlue Heron\n...plus 113 more.\nView the full list on Letterboxd\n.",
+    "review_text": "All of a Sudden\nEverytime\nThe Odyssey\nYou Can See Everything\n28 Years Later: The Bone Temple\nChronovisor\nArtificial\nClub Kid\nFatherland\nBlue Heron\n...plus 114 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {
@@ -49370,7 +49496,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "Summer of Sam\nBeau Travail\nBamboozled\nDead Presidents\nHoly Motors\nSaint Omer\nVelvet Goldmine\nWorking Girls\nElvis\nHappiness\n...plus 147 more.\nView the full list on Letterboxd\n.",
+    "review_text": "Summer of Sam\nBeau Travail\nBamboozled\nDead Presidents\nHoly Motors\nSaint Omer\nVelvet Goldmine\nWorking Girls\nElvis\nHappiness\n...plus 148 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {
@@ -49748,7 +49874,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "In chronological order, give or take an oversight derived from parental brain leakage.\nPonyo\nToy Story\nThe Nightmare Before Christmas\nFinding Nemo\nWish\nChicken Run: Dawn of the Nugget\nMigration\nThe Lion King\nThe Muppet Christmas Carol\nAladdin\n...plus 149 more.\nView the full list on Letterboxd\n.",
+    "review_text": "In chronological order, give or take an oversight derived from parental brain leakage.\nPonyo\nToy Story\nThe Nightmare Before Christmas\nFinding Nemo\nWish\nChicken Run: Dawn of the Nugget\nMigration\nThe Lion King\nThe Muppet Christmas Carol\nAladdin\n...plus 150 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {
@@ -55310,7 +55436,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "Official list of all films covered on the podcast. This list used to be ranked by rating but due to volume of films it has been updated to chronological episode order. Hit \"read notes\" for links to individual episodes for films below as well as official ratings for each\u2026\nwww.sleazoidspodcast.com/\nFor weekly updates follow the official letterboxd account:\nletterboxd.com/SLEAZOIDS/\nListen to all the free episodes on\nSoundcloud\n,\nApple Podcasts\nor\nSpotify\n!!!\nFor access to our back catalog of bonus episodes (over 190 now) and all future bonus episodes (2 more every month), subscribe on\nPatreon\n!!!\nFollow us on\nTwitter\n!!!\nLike us on\nFacebook\n!!!\nBUY THE 'SLEAZOIDS' SHIRT\n.\nBUY THE 'SLEAZOIDS' HAT\n.\nThe Hills Have Eyes\ntalked about on ep 1 which you can find here on\nsoundcloud\nor\nitunes\njosh's rating: 4/5*\njamie's rating: 4/5*\nSpider Baby\ntalked about on ep 1 which you can find here on\nsoundcloud\nor\nitunes\njosh's rating: 4/5*\njamie's rating: 4/5*\nDirty Harry\ntalked about on ep 2 which you can find here on\nsoundcloud\nor\nitunes\njosh's rating: 4/5*\njamie's rating: 4/5*\nRaw Deal\ntalked about on ep2 which you can find here on\nsoundcloud\nor\nitunes\njosh's rating: 3/5*\njamie's rating: 3/5*\nFemale Prisoner #701: Scorpion\ntalked about on ep 3 which you can find here on\nsoundcloud\nor\nitunes\njosh's rating: 5/5*\njamie's rating: 4/5*\nKill Bill: Vol. 1\ntalked about on ep 3 which you can find here on\nsoundcloud\nor\nitunes\njosh's rating: 5/5*\njamie's rating: 5/5*\nLong Weekend\ntalked about on ep 4 which you can find here on\nsoundcloud\nor\nitunes\njosh's rating: 4/5*\njamie's rating: 4/5*\nandrew's rating: 3.5/5\nRazorback\ntalked about on ep 4 which you can find here on\nsoundcloud\nor\nitunes\njosh's rating: 4/5*\njamie's rating: 3/5*\nandrew's rating: 4/5\nDeath Wish\ntalked about on ep 5 which you can find here on\nsoundcloud\nor\nitunes\njosh's rating: 3/5*\njamie's rating: 3/5*\nDeath Wish II\ntalked about on ep 5 which you can find here on\nsoundcloud\nor\nitunes\njosh's rating: 2/5*\njamie's rating: 3/5*\n...plus 898 more.\nView the full list on Letterboxd\n.",
+    "review_text": "Official list of all films covered on the podcast. This list used to be ranked by rating but due to volume of films it has been updated to chronological episode order. Hit \"read notes\" for links to individual episodes for films below as well as official ratings for each\u2026\nwww.sleazoidspodcast.com/\nFor weekly updates follow the official letterboxd account:\nletterboxd.com/SLEAZOIDS/\nListen to all the free episodes on\nSoundcloud\n,\nApple Podcasts\nor\nSpotify\n!!!\nFor access to our back catalog of bonus episodes (over 190 now) and all future bonus episodes (2 more every month), subscribe on\nPatreon\n!!!\nFollow us on\nTwitter\n!!!\nLike us on\nFacebook\n!!!\nBUY THE 'SLEAZOIDS' SHIRT\n.\nBUY THE 'SLEAZOIDS' HAT\n.\nThe Hills Have Eyes\ntalked about on ep 1 which you can find here on\nsoundcloud\nor\nitunes\njosh's rating: 4/5*\njamie's rating: 4/5*\nSpider Baby\ntalked about on ep 1 which you can find here on\nsoundcloud\nor\nitunes\njosh's rating: 4/5*\njamie's rating: 4/5*\nDirty Harry\ntalked about on ep 2 which you can find here on\nsoundcloud\nor\nitunes\njosh's rating: 4/5*\njamie's rating: 4/5*\nRaw Deal\ntalked about on ep2 which you can find here on\nsoundcloud\nor\nitunes\njosh's rating: 3/5*\njamie's rating: 3/5*\nFemale Prisoner #701: Scorpion\ntalked about on ep 3 which you can find here on\nsoundcloud\nor\nitunes\njosh's rating: 5/5*\njamie's rating: 4/5*\nKill Bill: Vol. 1\ntalked about on ep 3 which you can find here on\nsoundcloud\nor\nitunes\njosh's rating: 5/5*\njamie's rating: 5/5*\nLong Weekend\ntalked about on ep 4 which you can find here on\nsoundcloud\nor\nitunes\njosh's rating: 4/5*\njamie's rating: 4/5*\nandrew's rating: 3.5/5\nRazorback\ntalked about on ep 4 which you can find here on\nsoundcloud\nor\nitunes\njosh's rating: 4/5*\njamie's rating: 3/5*\nandrew's rating: 4/5\nDeath Wish\ntalked about on ep 5 which you can find here on\nsoundcloud\nor\nitunes\njosh's rating: 3/5*\njamie's rating: 3/5*\nDeath Wish II\ntalked about on ep 5 which you can find here on\nsoundcloud\nor\nitunes\njosh's rating: 2/5*\njamie's rating: 3/5*\n...plus 900 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {

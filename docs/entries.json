@@ -1,5 +1,41 @@
 [
   {
+    "id": "guid:letterboxd-review-1608542519",
+    "guid": "letterboxd-review-1608542519",
+    "username": "davidlsims",
+    "critic_tier": "secondary",
+    "creator_display_name": "David Sims",
+    "film_title": "Madden",
+    "film_year": 2026,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/davidlsims/film/madden-2026/",
+    "watched_date": "2026-11-29",
+    "publication_date": "2026-11-29",
+    "rating": 0.5,
+    "liked": null,
+    "rewatch": false,
+    "review_text": "I love Funny or Die",
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/0/2/0/2/3/9/1020239-madden-2026-0-600-0-900-crop.jpg?v=e57ac54c27"
+  },
+  {
+    "id": "guid:letterboxd-review-1608316057",
+    "guid": "letterboxd-review-1608316057",
+    "username": "brofromanother",
+    "critic_tier": "primary",
+    "creator_display_name": "Adam Nayman",
+    "film_title": "H\u00e4xan",
+    "film_year": 1922,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/brofromanother/film/haxan/",
+    "watched_date": "2026-11-29",
+    "publication_date": "2026-11-29",
+    "rating": null,
+    "liked": null,
+    "rewatch": true,
+    "review_text": "Wrote a paper about this film for Bart Testa's European Cinemas and Societies class back in 2002. The sole comment ,scribbled on the front cover, was: \"very well written: C+.\" I still have the paper in my office.\nAnyway, showing clips from Haxan tomorrow in class, what is life",
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/8/8/7/1/8871-haxan-0-600-0-900-crop.jpg?v=cd0cff7624"
+  },
+  {
     "id": "guid:letterboxd-watch-1607861936",
     "guid": "letterboxd-watch-1607861936",
     "username": "SeanFennessey",
@@ -90,6 +126,24 @@
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/8/8/9/4/0/188940-nuts-in-may-0-600-0-900-crop.jpg?v=5ee1b6a07e"
   },
   {
+    "id": "guid:letterboxd-review-1608650423",
+    "guid": "letterboxd-review-1608650423",
+    "username": "thejoshl",
+    "critic_tier": "primary",
+    "creator_display_name": "Josh Lewis",
+    "film_title": "Pocket Mirror",
+    "film_year": 2026,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/thejoshl/film/pocket-mirror/",
+    "watched_date": "2026-11-28",
+    "publication_date": "2026-11-29",
+    "rating": null,
+    "liked": null,
+    "rewatch": false,
+    "review_text": "If you've ever worked a shitty retail job at a ghostly mall in Southern Ontario then I think you'll find a lot to relate to in this uncomfortably eerie drama about a dead-end clothing store employee who begins to become self-aware of and question her hollow, simulated existence. Writer-director Adrian Murray does a really good job of taking these ordinary, mundane routines and generating a clinical, slow-burn, depressed dread out of them, and Sofia Banzhaf is excellent at mining both comedy and sadness out of her strange, robotic ennui that she anxiously scratches at like an itch. I think there's a chance some could be frustrated by how long this takes to reveal what's happening/causing the pressurized feeling that something is wrong with her world (boy is there!), but personally I found it rewarding that Murray keeps so many of the most important details on the periphery and finds so many sideways angles in which to make his eventual harrowing reveals. There's a confidently quiet stillness to the approach that's comfortable playing out entire scenes of her folding clothes at work, lounging around the apartment, etc. and letting the bizarre details accumulate until they eventually break the lo-fi liminal space reality (achieved via some nice production design/cinematography) open: the odd behavior of her black cat, the hilarious amount of door slamming, the missing Steve Madden shoebox, the mall security guy, the random open wounds that keep occurring, the corny diegetic pop songs (and the great ending they set-up!), the brief blonde doppelg\u00e4nger detour, the spa robot, the most cringe-inducingly real attempt to borrow money from a family member/break-up with someone with the help of ChatGPT I've seen. Good stuff. Love a mirror reflection shot. Had a few moments that kinda reminded me of Tsai Ming-liang's\nThe Hole\nand the futuristic timeline stuff in\nThe Beast\n.",
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/5/0/6/7/3/5/1506735-pocket-mirror-0-600-0-900-crop.jpg?v=cc0029ee9f"
+  },
+  {
     "id": "guid:letterboxd-review-1608181306",
     "guid": "letterboxd-review-1608181306",
     "username": "silentdawn",
@@ -124,6 +178,24 @@
     "rewatch": false,
     "review_text": "kinda rips? pillow fort sequence really well done?? insanely consistent franchise (haven't seen Last Key)",
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/1/7/4/1/5/7/1174157-insidious-out-of-the-further-0-600-0-900-crop.jpg?v=b6c81c5505"
+  },
+  {
+    "id": "guid:letterboxd-review-1608267422",
+    "guid": "letterboxd-review-1608267422",
+    "username": "silentdawn",
+    "critic_tier": "secondary",
+    "creator_display_name": "SilentDawn",
+    "film_title": "The Further Mis-Adventures of Cliff Booth",
+    "film_year": 2026,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/silentdawn/film/the-further-mis-adventures-of-cliff-booth/",
+    "watched_date": "2026-11-25",
+    "publication_date": "2026-11-29",
+    "rating": 4.0,
+    "liked": null,
+    "rewatch": false,
+    "review_text": "80\nA burnished fetish object, with sleek surfaces and seedance 2.5 prompts masking an intensely incongruous (and productive) relationship between writer and showrunner. A Tarantino film for the Content Era. David Fincher's capacity for meticulous OCD musicality has an euphoric output in several extended moments - closing time checklist at the New Beverly, a jam-packed tiki bar (complete with mud wrestling!), a resigned work function night out at the\nLooking for Mr. Goodbar\npremiere - and the highs of scene structure, montage, editing and pacing are as staggering as one would expect from one of cinema's great tinkerers giving his fussiness over to QT and his tossed-off screenplay pages.\nThe lows are...not quite as convincing, even if the generative AI can often be misconstrued as the usual shoddy VFX work that wouldn't be out of place in something like\nZodiac\nor\nGone Girl\n. Not even trying to be sanctimonious about this (check my ratings on\nHere\n,\nBaby Invasion\n,\nThe Brutalist\n, and\nOnce Upon a Time in Harlem\nif you're curious, all which unfortunately utilize gen AI in some capacity), but beyond the ethical and moral and environmental quandaries, it looks like total dogshit (most notably in the intro of the Scott Caan character, complete with QT narration) in contrast to the glorious set-dressing and costuming surrounding it. If I didn't notice gen AI in the first place (such as the mostly seamless wig correction, eye-line adjustment, digital doubling, de-aging etc), would I still be complaining about it? I would like to say yes, but the hypocrisy of our favorite artists diving headfirst into the dark side of technological progress isn't lost on me.\nTarantino's script furthers the sweetness and delicacy of OUATIH by committing to Cliff Booth not just as a man out of time but a person fully rendered as mythological (\"Do I know you from somewhere?\"). We spend plenty of cozy low-key moments with Cliff and his dad (\"He's the best!\"), and anything professional that services the necessities of plot are contorted as to further understand Booth's now-distanced proximity to Hollywood (all of the location chapter cards make this explicit) as a space that he's chosen to occupy. It only makes sense that, by extension, Tarantino's hard-on for all things analog is given a fascinating detachment here, as Fincher's futurism complicates a filmic world previously displayed cinematically as something pure and tactile. There's not one frame in\nCliff Booth\nthat isn't fussed over, manipulated, tweaked and post-processed, all in favor of servicing a former shell of itself.\nThis is manifested quite overtly in the form of the Verdusco brothers, who seem to fit the mold of yet another bumbling comedic crime couple only to systemically dispatch their adversaries with ruthless efficiency and cold-blooded practicality. We're no longer in 1969, where the evil of the world is still in the hands of bumbling hippies easily defeated by a stuntman and his dog. Instead, 1977 feels closer to the doomed romantic anguish of the\nJackie Brown\nuniverse, especially in the budding relationship between Cliff Booth and Karen Crosby, played with lights-out vulnerability by Elizabeth Debicki. The firecrackers on display here are truly one of a kind, with a particular balcony scene that is both seductive and embarrassing, forthcoming and restrained. Brad Pitt is of course outstanding as the central anchor, but the character is only as interesting as the people he's placed in contast to, and there's a smorgasbord of memorable personalities existing in this world.\nTo say that I loved this movie is complicated. Because I did. And I also didn't. I felt myself radically swinging in and out of its arms, being pulled and pushed and prodded. Fincher's tired perfectionist outlook makes for a film that is both luxurious and compacted, and it quite frequently is torn between its own effectiveness and the promise of a more elegant form that is brutally cut short. \"This don't mean shit to me\" isn't just a life-affirming line from our fixer protagonist, but also a depressingly honest admission from one of the most distinctive trailblazing directors of the last thirty years.",
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/3/4/3/3/9/1334339-the-further-mis-adventures-of-cliff-booth-0-600-0-900-crop.jpg?v=60142816e0"
   },
   {
     "id": "guid:letterboxd-watch-1607243029",
@@ -47606,7 +47678,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "All of a Sudden\nEverytime\nThe Odyssey\nYou Can See Everything\n28 Years Later: The Bone Temple\nChronovisor\nArtificial\nClub Kid\nFatherland\nBlue Heron\n...plus 115 more.\nView the full list on Letterboxd\n.",
+    "review_text": "All of a Sudden\nEverytime\nThe Odyssey\nYou Can See Everything\n28 Years Later: The Bone Temple\nChronovisor\nArtificial\nClub Kid\nFatherland\nBlue Heron\n...plus 116 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {

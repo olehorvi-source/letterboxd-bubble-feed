@@ -1,5 +1,23 @@
 [
   {
+    "id": "guid:letterboxd-watch-1607861936",
+    "guid": "letterboxd-watch-1607861936",
+    "username": "SeanFennessey",
+    "critic_tier": "secondary",
+    "creator_display_name": "Sean Fennessey",
+    "film_title": "Jimmy",
+    "film_year": 2026,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/seanfennessey/film/jimmy-2026/",
+    "watched_date": "2026-11-28",
+    "publication_date": "2026-11-29",
+    "rating": null,
+    "liked": null,
+    "rewatch": false,
+    "review_text": null,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/1/2/4/7/4/8/1124748-jimmy-2026-0-600-0-900-crop.jpg?v=78c60dcc2d"
+  },
+  {
     "id": "guid:letterboxd-watch-1607579299",
     "guid": "letterboxd-watch-1607579299",
     "username": "davidlsims",
@@ -70,6 +88,24 @@
     "rewatch": false,
     "review_text": null,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/8/8/9/4/0/188940-nuts-in-may-0-600-0-900-crop.jpg?v=5ee1b6a07e"
+  },
+  {
+    "id": "guid:letterboxd-review-1608181306",
+    "guid": "letterboxd-review-1608181306",
+    "username": "silentdawn",
+    "critic_tier": "secondary",
+    "creator_display_name": "SilentDawn",
+    "film_title": "Superbabies: Baby Geniuses 2",
+    "film_year": 2004,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/silentdawn/film/superbabies-baby-geniuses-2/",
+    "watched_date": "2026-11-28",
+    "publication_date": "2026-11-29",
+    "rating": 0.5,
+    "liked": null,
+    "rewatch": true,
+    "review_text": "2\nIt's so funny to say out loud that the director of\nDeathdream\nand\nBlack Christmas\nmade\nSuperbabies: Baby Geniuses 2.\nJust try it and see what happens.",
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/3/1/4/5/0/31450-superbabies-baby-geniuses-2-0-600-0-900-crop.jpg?v=2d917e3ae0"
   },
   {
     "id": "guid:letterboxd-review-1607462326",
@@ -48740,7 +48776,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "I somewhat arbitrarily define feature-length as 45 minutes or longer. (Rounded up 11 seconds, in the case of\nChime.\n)\nAverage films seen per year (that I\u2019ve been alive): 170\nThe Late Show\nQueen at Sea\nEvery Little Step\nHamlet\nThe Sun Never Sets\nThe Road\nResident Evil\nPhase IV\nFilipi\u00f1ana\nDon't Torture a Duckling\n...plus 10057 more.\nView the full list on Letterboxd\n.",
+    "review_text": "I somewhat arbitrarily define feature-length as 45 minutes or longer. (Rounded up 11 seconds, in the case of\nChime.\n)\nAverage films seen per year (that I\u2019ve been alive): 170\nMouse\nThe Late Show\nQueen at Sea\nEvery Little Step\nHamlet\nThe Sun Never Sets\nThe Road\nResident Evil\nPhase IV\nFilipi\u00f1ana\n...plus 10058 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {
@@ -56912,7 +56948,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "Created the day I could not for the life of me remember whether I have a copy of\nHope and Glory\nand had to go through my entire collection. (I do not.) (UPDATE: I now have it on Blu-ray.)\nFor best curiosity browsing, resort the list by release date.\n(Does not include Blu-rays, as those are actually alphabetized on shelves. I ran out of space for the standard DVDs long ago.)\nAfter Life\nAll the Real Girls\nAn Amazing Couple\nAnnie Hall\nAuthor: The JT LeRoy Story\nThe Best Years of Our Lives\nThe Big Sleep\nBird People\nThe Boss of It All\nBus 174\n...plus 128 more.\nView the full list on Letterboxd\n.",
+    "review_text": "Created the day I could not for the life of me remember whether I have a copy of\nHope and Glory\nand had to go through my entire collection. (I do not.) (UPDATE: I now have it on Blu-ray.)\nFor best curiosity browsing, resort the list by release date.\n(Does not include Blu-rays, as those are actually alphabetized on shelves. I ran out of space for the standard DVDs long ago.)\nAfter Life\nAll the Real Girls\nAn Amazing Couple\nAnnie Hall\nAuthor: The JT LeRoy Story\nThe Best Years of Our Lives\nThe Big Sleep\nBird People\nThe Boss of It All\nBus 174\n...plus 126 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {
@@ -57146,7 +57182,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "Zodiac\nThe Girl with the Dragon Tattoo\nFight Club\nThe Game\nThe Social Network\nSe7en\nMank\nGone Girl\nPanic Room\nAlien\u00b3\n...plus 1 more.\nView the full list on Letterboxd\n.",
+    "review_text": "Zodiac\nThe Girl with the Dragon Tattoo\nMank\nGone Girl\nThe Game\nFight Club\nThe Social Network\nSe7en\nPanic Room\nAlien\u00b3\n...plus 1 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {
@@ -57560,7 +57596,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "Thank christ for the annual half-price sales.\nAce in the Hole\nAfter Hours\nAlex Wheatle\nAll That Heaven Allows\nAnatomy of a Murder\nAll About Eve\nAll That Jazz\nArmy of Shadows\nAn Autumn Afternoon\nBadlands\n...plus 302 more.\nView the full list on Letterboxd\n.",
+    "review_text": "Thank christ for the annual half-price sales.\nAce in the Hole\nAfter Hours\nAlex Wheatle\nAll That Heaven Allows\nAnatomy of a Murder\nAll About Eve\nAll That Jazz\nArmy of Shadows\nAn Autumn Afternoon\nBadlands\n...plus 304 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   }
 ]

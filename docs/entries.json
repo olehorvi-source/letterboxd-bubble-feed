@@ -1,5 +1,41 @@
 [
   {
+    "id": "guid:letterboxd-watch-1609088459",
+    "guid": "letterboxd-watch-1609088459",
+    "username": "SeanFennessey",
+    "critic_tier": "secondary",
+    "creator_display_name": "Sean Fennessey",
+    "film_title": "Howling II: Stirba - Werewolf Bitch",
+    "film_year": 1985,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/seanfennessey/film/howling-ii-stirba-werewolf-bitch/",
+    "watched_date": "2026-11-29",
+    "publication_date": "2026-11-30",
+    "rating": null,
+    "liked": null,
+    "rewatch": false,
+    "review_text": null,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/3/2/5/4/9/32549-howling-ii-your-sister-is-a-werewolf-0-600-0-900-crop.jpg?v=be03ac4174"
+  },
+  {
+    "id": "guid:letterboxd-review-1609220999",
+    "guid": "letterboxd-review-1609220999",
+    "username": "davidlsims",
+    "critic_tier": "secondary",
+    "creator_display_name": "David Sims",
+    "film_title": "Iron Boy",
+    "film_year": 2026,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/davidlsims/film/iron-boy/",
+    "watched_date": "2026-11-29",
+    "publication_date": "2026-11-30",
+    "rating": 3.5,
+    "liked": null,
+    "rewatch": false,
+    "review_text": "nice",
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/8/5/1/7/4/7/851747-iron-boy-0-600-0-900-crop.jpg?v=da60ad7b48"
+  },
+  {
     "id": "guid:letterboxd-review-1608542519",
     "guid": "letterboxd-review-1608542519",
     "username": "davidlsims",
@@ -47678,7 +47714,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "All of a Sudden\nEverytime\nThe Odyssey\nYou Can See Everything\n28 Years Later: The Bone Temple\nChronovisor\nArtificial\nClub Kid\nFatherland\nBlue Heron\n...plus 116 more.\nView the full list on Letterboxd\n.",
+    "review_text": "All of a Sudden\nEverytime\nThe Odyssey\nYou Can See Everything\n28 Years Later: The Bone Temple\nChronovisor\nArtificial\nClub Kid\nFatherland\nBlue Heron\n...plus 117 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {

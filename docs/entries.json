@@ -1,5 +1,59 @@
 [
   {
+    "id": "guid:letterboxd-watch-1610002824",
+    "guid": "letterboxd-watch-1610002824",
+    "username": "jlalibs",
+    "critic_tier": "primary",
+    "creator_display_name": "Justin LaLiberty",
+    "film_title": "Good for Nothing",
+    "film_year": 2012,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/jlalibs/film/good-for-nothing-2012/",
+    "watched_date": "2026-11-30",
+    "publication_date": "2026-11-30",
+    "rating": 3.5,
+    "liked": null,
+    "rewatch": false,
+    "review_text": null,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/3/9/2/5/6/539256-good-for-nothing-2012-0-600-0-900-crop.jpg?v=0e731df5af"
+  },
+  {
+    "id": "guid:letterboxd-review-1609999542",
+    "guid": "letterboxd-review-1609999542",
+    "username": "brofromanother",
+    "critic_tier": "primary",
+    "creator_display_name": "Adam Nayman",
+    "film_title": "I Am Not a Witch",
+    "film_year": 2017,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/brofromanother/film/i-am-not-a-witch/",
+    "watched_date": "2026-11-30",
+    "publication_date": "2026-11-30",
+    "rating": null,
+    "liked": null,
+    "rewatch": true,
+    "review_text": "Smart, smart filmmaker",
+    "poster_url": "https://a.ltrbxd.com/resized/sm/upload/3d/jy/2z/zt/tWkbuUHugbckItwcyCf8uq1utOJ-0-600-0-900-crop.jpg?v=f6f638eade"
+  },
+  {
+    "id": "guid:letterboxd-review-1609925325",
+    "guid": "letterboxd-review-1609925325",
+    "username": "jlalibs",
+    "critic_tier": "primary",
+    "creator_display_name": "Justin LaLiberty",
+    "film_title": "Lost Souls",
+    "film_year": 1980,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/jlalibs/film/lost-souls-1980/",
+    "watched_date": "2026-11-30",
+    "publication_date": "2026-11-30",
+    "rating": 3.5,
+    "liked": null,
+    "rewatch": true,
+    "review_text": "unsurprisingly from the director of\nMen Behind the Sun\n, when you consider just how much of its runtime is devoted to torture sequences, but its rampant brutality isn\u2019t just rote nihilism, this is also primo goofy exploitation cinema that is reverent for the scuzz of the 70s while embracing the pop sensibilities of the 80s \u2014 a great time if you can stomach it",
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/0/7/6/4/8/107648-lost-souls-1980-0-600-0-900-crop.jpg?v=d5956f5382"
+  },
+  {
     "id": "guid:letterboxd-watch-1609088459",
     "guid": "letterboxd-watch-1609088459",
     "username": "SeanFennessey",
@@ -18,6 +72,24 @@
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/3/2/5/4/9/32549-howling-ii-your-sister-is-a-werewolf-0-600-0-900-crop.jpg?v=be03ac4174"
   },
   {
+    "id": "guid:letterboxd-review-1609634819",
+    "guid": "letterboxd-review-1609634819",
+    "username": "SeanFennessey",
+    "critic_tier": "secondary",
+    "creator_display_name": "Sean Fennessey",
+    "film_title": "Meantime",
+    "film_year": 1983,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/seanfennessey/film/meantime/",
+    "watched_date": "2026-11-29",
+    "publication_date": "2026-11-30",
+    "rating": null,
+    "liked": null,
+    "rewatch": true,
+    "review_text": "For me, Leigh\u2019s masterpiece.",
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/8/2/2/7/8227-meantime-0-600-0-900-crop.jpg?v=f3f40143ac"
+  },
+  {
     "id": "guid:letterboxd-review-1609220999",
     "guid": "letterboxd-review-1609220999",
     "username": "davidlsims",
@@ -34,6 +106,24 @@
     "rewatch": false,
     "review_text": "nice",
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/8/5/1/7/4/7/851747-iron-boy-0-600-0-900-crop.jpg?v=da60ad7b48"
+  },
+  {
+    "id": "guid:letterboxd-review-1609516549",
+    "guid": "letterboxd-review-1609516549",
+    "username": "gemko",
+    "critic_tier": "secondary",
+    "creator_display_name": "Mike D'Angelo",
+    "film_title": "Mouse",
+    "film_year": 2026,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/gemko/film/mouse-2026/",
+    "watched_date": "2026-11-28",
+    "publication_date": "2026-11-30",
+    "rating": 3.5,
+    "liked": null,
+    "rewatch": false,
+    "review_text": "64/100\nBailed on\nGhostlight\ntwo years ago, finding it too overtly therapeutic...but doing so hurt a little, as I'd fallen for Katherine Mallen Kupferer (who appeared in that film opposite both of her real-life parents) and was tempted to stick with the film for her alone.\n(Rest of the review, along with everything else I write, available via ultra-cheap\nsubscription\n. Seriously, it\u2019s as little as $1 a month and for now that pays my rent.)",
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/1/2/4/2/8/8/1124288-mouse-2026-0-600-0-900-crop.jpg?v=cdf75b6edd"
   },
   {
     "id": "guid:letterboxd-review-1608542519",
@@ -50936,7 +51026,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "For randomization purposes. (Though I guess it might also be useful to my Patreon requesters.)\n10\n101 Reykjavik\nThe 13th Warrior\n18 Again!\n1900\n1969\n200 Cigarettes\n20,000 Leagues Under the Sea\n2010: The Year We Make Contact\nThe 24 Hour Woman\n...plus 2416 more.\nView the full list on Letterboxd\n.",
+    "review_text": "For randomization purposes. (Though I guess it might also be useful to my Patreon requesters.)\n10\n101 Reykjavik\nThe 13th Warrior\n18 Again!\n1900\n1969\n200 Cigarettes\n20,000 Leagues Under the Sea\n2010: The Year We Make Contact\nThe 24 Hour Woman\n...plus 2415 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {
@@ -55058,7 +55148,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "feel free to suggest ones i've missed!\nDark of the Sun\nThe Wizard of Gore\nThe Last House on the Left\nThe Texas Chain Saw Massacre\nBlood Sucking Freaks\nIlsa, the Tigress of Siberia\nThe Toolbox Murders\nThe Driller Killer\nCity of the Living Dead\nMotel Hell\n...plus 34 more.\nView the full list on Letterboxd\n.",
+    "review_text": "feel free to suggest ones i've missed!\nDark of the Sun\nThe Wizard of Gore\nThe Last House on the Left\nThe Texas Chain Saw Massacre\nThe Incredible Torture Show\nIlsa, the Tigress of Siberia\nThe Toolbox Murders\nThe Driller Killer\nCity of the Living Dead\nMotel Hell\n...plus 34 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {
@@ -57074,7 +57164,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "10 to Midnight\n101 Reykjavik\n15 Minutes\n1941\n28 Years Later\n28 Years Later: The Bone Temple\n3 from Hell\n300\n3000 Miles to Graceland\n31\n...plus 2124 more.\nView the full list on Letterboxd\n.",
+    "review_text": "10 to Midnight\n101 Reykjavik\n15 Minutes\n1941\n28 Years Later\n28 Years Later: The Bone Temple\n3 from Hell\n300\n3000 Miles to Graceland\n31\n...plus 2125 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {

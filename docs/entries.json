@@ -1,5 +1,59 @@
 [
   {
+    "id": "guid:letterboxd-review-1616476638",
+    "guid": "letterboxd-review-1616476638",
+    "username": "brofromanother",
+    "critic_tier": "primary",
+    "creator_display_name": "Adam Nayman",
+    "film_title": "Trauma or, Monsters All",
+    "film_year": 2026,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/brofromanother/film/trauma-or-monsters-all/",
+    "watched_date": "2026-12-05",
+    "publication_date": "2026-12-05",
+    "rating": null,
+    "liked": null,
+    "rewatch": false,
+    "review_text": "Larry\u2019s Monster Squad (gang\u2019s all here), or his Widow\u2019s Bay (spooky small town mythology) maybe his Split (what do myths mean in the modern world?). Obviously, it\u2019s good,l. In perfect - or just slightly better - world, this charming and open-hearted little gem would emerge out of the camp miasma and get the exegesis it deserves in a(nother) year of monsters-as-metaphor discourse. If I\u2019m of the mind that LF is the great American genre filmmaker of the last thirty years - and most days I am - it\u2019s as much a polemical position as an aesthetic appreciation (\u201cthe medium is something I understand,\u201d he told me back in the day, and I\u2019ve yet to see anything like evidence to the contrary in his excellently crafted movies). I admire Frssenden\u2019s seriousness (one part sincerity, one part pretension, a sprinkling of eccentricity), his resourcefulness, his humility (even when presiding over and acting in a semi valedictory passion project) and his determination to colour vividly and passionately inside the lines of his chosen spaces. Kent Jones once described John Carpenter as a horror director without ulterior motives, and Fessenden resembles that remark with one little difference: he\u2019s always political not because he sees his material expressly as a vehicle for social commentary - beware those filmmakers who do - but because he\u2019s too observant to choose obliviousness. Juxtaposing his career with that of his buddy Kelly Reichardt makes plenty of sense of course - I\u2019ve thought about trying to write an overlapping director study, or to teach their films together in the auteur course at U of T - but maybe it\u2019d be fun to put him conversation with John Sayles. Beneath/Piranha works as a double bill, and so do Blackout/Howling. So maybe Trauma is - Return of Secaucus Seven?",
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/0/0/6/9/5/1400695-trauma-or-monsters-all-0-600-0-900-crop.jpg?v=cf38806e8e"
+  },
+  {
+    "id": "guid:letterboxd-review-1616455901",
+    "guid": "letterboxd-review-1616455901",
+    "username": "brofromanother",
+    "critic_tier": "primary",
+    "creator_display_name": "Adam Nayman",
+    "film_title": "Avengers: Age of Ultron",
+    "film_year": 2015,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/brofromanother/film/avengers-age-of-ultron/",
+    "watched_date": "2026-12-05",
+    "publication_date": "2026-12-05",
+    "rating": null,
+    "liked": null,
+    "rewatch": true,
+    "review_text": "After being bored blind by the Dark World last weekend the girls perked up for (most) of this; I was sort of grading papers on the couch and they got mad at me for not clarifying a couple of plot points - like why ScarJo can\u2019t have kids and why Sokovia isn\u2019t a real country - but I have had worse Friday nights. Lea asked to see pictures of James Spader afterwards (\u201cfor reference\u201d) so technically she\u2019s seen a screenshot from CRASH now - and also JACK\u2019S BACK (subject for further research).",
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/8/1/6/0/5/81605-avengers-age-of-ultron-0-600-0-900-crop.jpg?v=d315efaff1"
+  },
+  {
+    "id": "guid:letterboxd-watch-1616042071",
+    "guid": "letterboxd-watch-1616042071",
+    "username": "SeanFennessey",
+    "critic_tier": "secondary",
+    "creator_display_name": "Sean Fennessey",
+    "film_title": "14TH",
+    "film_year": 2026,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/seanfennessey/film/14th/",
+    "watched_date": "2026-12-04",
+    "publication_date": "2026-12-05",
+    "rating": null,
+    "liked": null,
+    "rewatch": false,
+    "review_text": null,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/5/9/8/8/7/2/1598872-14th-0-600-0-900-crop.jpg?v=d7b385c16e"
+  },
+  {
     "id": "guid:letterboxd-watch-1615967954",
     "guid": "letterboxd-watch-1615967954",
     "username": "davidlsims",
@@ -176,7 +230,7 @@
     "rating": null,
     "liked": null,
     "rewatch": true,
-    "review_text": "Funniest gag in this movie made by two of the best American directors to have never won a Best Director Oscar is to open it with their surrogate shooting someone who stole a Best Director Oscar.\nNot sorry, I love this.",
+    "review_text": "This review may contain spoilers.\nFunniest gag in this movie made by two of the best American directors to have never won a Best Director Oscar is to open it with their surrogate shooting someone who stole a Best Director Oscar.\nNot sorry, I love this.",
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/3/4/3/3/9/1334339-the-further-mis-adventures-of-cliff-booth-0-600-0-900-crop.jpg?v=60142816e0"
   },
   {
@@ -4479,7 +4533,7 @@
     "liked": null,
     "rewatch": false,
     "review_text": "finally, something that understands my equal fascination with gothic horror, video games and sex comedies \u2014 there\u2019s nothing else like it",
-    "poster_url": "https://a.ltrbxd.com/resized/film-poster/3/8/9/9/3/2/389932-dracula-s-angel-0-600-0-900-crop.jpg?v=151fdfdd54"
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/3/8/9/9/3/2/389932-draculas-angel-0-600-0-900-crop.jpg?v=c35c7c944d"
   },
   {
     "id": "guid:letterboxd-watch-1589295201",

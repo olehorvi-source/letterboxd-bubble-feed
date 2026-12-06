@@ -1,5 +1,41 @@
 [
   {
+    "id": "guid:letterboxd-watch-1617756223",
+    "guid": "letterboxd-watch-1617756223",
+    "username": "SeanFennessey",
+    "critic_tier": "secondary",
+    "creator_display_name": "Sean Fennessey",
+    "film_title": "SCTV: The Greatest Show You've Never Heard Of",
+    "film_year": 2026,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/seanfennessey/film/sctv-the-greatest-show-youve-never-heard/",
+    "watched_date": "2026-12-05",
+    "publication_date": "2026-12-06",
+    "rating": null,
+    "liked": null,
+    "rewatch": false,
+    "review_text": null,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/6/2/0/8/9/5/1620895-sctv-the-greatest-show-youve-never-heard-0-600-0-900-crop.jpg?v=8419e84383"
+  },
+  {
+    "id": "guid:letterboxd-list-89659096",
+    "guid": "letterboxd-list-89659096",
+    "username": "thejoshl",
+    "critic_tier": "primary",
+    "creator_display_name": "Josh Lewis",
+    "film_title": "Video Trash & Treasures",
+    "film_year": null,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/thejoshl/list/video-trash-treasures/",
+    "watched_date": null,
+    "publication_date": "2026-12-06",
+    "rating": null,
+    "liked": null,
+    "rewatch": null,
+    "review_text": "by L.A. Morse.\nAll movies covered in Volume I and II organized by \"festival\".\nInseminoid\nSection 1: Creature Features\nAn Unnatural History of Aliens, Monsters and Mutations\nFestival 1: She's Got Slime All Over Her!\nA Galaxy of Aliens, Plain and Fancy\nSubgenre: Aliens in Space\nGalaxy of Terror\nSection 1: Creature Features\nAn Unnatural History of Aliens, Monsters and Mutations\nFestival 1: She's Got Slime All Over Her!\nA Galaxy of Aliens, Plain and Fancy\nSubgenre: Aliens in Space\nCreature\nSection 1: Creature Features\nAn Unnatural History of Aliens, Monsters and Mutations\nFestival 1: She's Got Slime All Over Her!\nA Galaxy of Aliens, Plain and Fancy\nSubgenre: Aliens in Space\nStar Crystal\nSection 1: Creature Features\nAn Unnatural History of Aliens, Monsters and Mutations\nFestival 1: She's Got Slime All Over Her!\nA Galaxy of Aliens, Plain and Fancy\nSubgenre: Aliens in Space\nContamination\nSection 1: Creature Features\nAn Unnatural History of Aliens, Monsters and Mutations\nFestival 1: She's Got Slime All Over Her!\nA Galaxy of Aliens, Plain and Fancy\nSubgenre: Dining Out On Earth\nThe Deadly Spawn\nSection 1: Creature Features\nAn Unnatural History of Aliens, Monsters and Mutations\nFestival 1: She's Got Slime All Over Her!\nA Galaxy of Aliens, Plain and Fancy\nSubgenre: Dining Out On Earth\nPrey\nSection 1: Creature Features\nAn Unnatural History of Aliens, Monsters and Mutations\nFestival 1: She's Got Slime All Over Her!\nA Galaxy of Aliens, Plain and Fancy\nSubgenre: Dining Out On Earth\nThe Falling\nSection 1: Creature Features\nAn Unnatural History of Aliens, Monsters and Mutations\nFestival 1: She's Got Slime All Over Her!\nA Galaxy of Aliens, Plain and Fancy\nSubgenre: Dining Out On Earth\nLifeforce\nSection 1: Creature Features\nAn Unnatural History of Aliens, Monsters and Mutations\nFestival 1: She's Got Slime All Over Her!\nA Galaxy of Aliens, Plain and Fancy\nSubgenre: Dining Out On Earth\nDemonwarp\nSection 1: Creature Features\nAn Unnatural History of Aliens, Monsters and Mutations\nFestival 1: She's Got Slime All Over Her!\nA Galaxy of Aliens, Plain and Fancy\nSubgenre: Dining Out On Earth\n...plus 951 more.\nView the full list on Letterboxd\n.",
+    "poster_url": null
+  },
+  {
     "id": "guid:letterboxd-watch-1617139490",
     "guid": "letterboxd-watch-1617139490",
     "username": "theolejake",
@@ -1239,7 +1275,7 @@
     "liked": null,
     "rewatch": false,
     "review_text": null,
-    "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/2/1/6/9/42169-the-truth-about-demons-0-600-0-900-crop.jpg?v=93e0f76a29"
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/2/1/6/9/42169-the-irrefutable-truth-about-demons-0-600-0-900-crop.jpg?v=dd8b0a3614"
   },
   {
     "id": "guid:letterboxd-watch-1610002824",
@@ -51080,7 +51116,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "(70mm, 35mm, 16mm)\nInterstellar\nInherent Vice\nHeat\nThe Hateful Eight\nJaws\n2001: A Space Odyssey\nPlanet Terror\nDeath Proof\nTwin Peaks: Fire Walk with Me\nThe Silence of the Lambs\n...plus 319 more.\nView the full list on Letterboxd\n.",
+    "review_text": "(70mm, 35mm, 16mm)\nInterstellar\nInherent Vice\nHeat\nThe Hateful Eight\nJaws\n2001: A Space Odyssey\nPlanet Terror\nDeath Proof\nTwin Peaks: Fire Walk with Me\nThe Silence of the Lambs\n...plus 320 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {

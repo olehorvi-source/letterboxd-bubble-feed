@@ -1,5 +1,59 @@
 [
   {
+    "id": "guid:letterboxd-watch-1619021469",
+    "guid": "letterboxd-watch-1619021469",
+    "username": "davidlsims",
+    "critic_tier": "secondary",
+    "creator_display_name": "David Sims",
+    "film_title": "The Irishman",
+    "film_year": 2019,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/davidlsims/film/the-irishman-2019/1/",
+    "watched_date": "2026-12-06",
+    "publication_date": "2026-12-07",
+    "rating": 4.5,
+    "liked": null,
+    "rewatch": true,
+    "review_text": null,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/3/3/3/2/0/3/333203-the-irishman-0-600-0-900-crop.jpg?v=44b0138d78"
+  },
+  {
+    "id": "guid:letterboxd-review-1619304930",
+    "guid": "letterboxd-review-1619304930",
+    "username": "SeanFennessey",
+    "critic_tier": "secondary",
+    "creator_display_name": "Sean Fennessey",
+    "film_title": "Harry Potter and the Philosopher's Stone",
+    "film_year": 2001,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/seanfennessey/film/harry-potter-and-the-philosophers-stone/",
+    "watched_date": "2026-12-06",
+    "publication_date": "2026-12-07",
+    "rating": 3.0,
+    "liked": null,
+    "rewatch": true,
+    "review_text": "Got a five-year-old casting spells all over the house.",
+    "poster_url": "https://a.ltrbxd.com/resized/sm/upload/5t/cj/6w/6e/harrypotter2-0-600-0-900-crop.jpg?v=0053b4ed93"
+  },
+  {
+    "id": "guid:letterboxd-review-1615967954",
+    "guid": "letterboxd-review-1615967954",
+    "username": "davidlsims",
+    "critic_tier": "secondary",
+    "creator_display_name": "David Sims",
+    "film_title": "Pin",
+    "film_year": 1988,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/davidlsims/film/pin/",
+    "watched_date": "2026-12-04",
+    "publication_date": "2026-12-07",
+    "rating": 4.0,
+    "liked": null,
+    "rewatch": false,
+    "review_text": "Pin for president",
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/2/3/0/9/4/23094-pin-0-600-0-900-crop.jpg?v=7267b4d11d"
+  },
+  {
     "id": "guid:letterboxd-watch-1618731742",
     "guid": "letterboxd-watch-1618731742",
     "username": "riotglasses",
@@ -767,7 +821,7 @@
     "letterboxd_entry_url": "https://letterboxd.com/davidlsims/film/funny-ha-ha/",
     "watched_date": "2026-12-02",
     "publication_date": "2026-12-03",
-    "rating": null,
+    "rating": 3.5,
     "liked": null,
     "rewatch": false,
     "review_text": null,
@@ -51674,7 +51728,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "In chronological order, give or take an oversight derived from parental brain leakage.\nPonyo\nToy Story\nThe Nightmare Before Christmas\nFinding Nemo\nWish\nChicken Run: Dawn of the Nugget\nMigration\nThe Lion King\nThe Muppet Christmas Carol\nAladdin\n...plus 150 more.\nView the full list on Letterboxd\n.",
+    "review_text": "In chronological order, give or take an oversight derived from parental brain leakage.\nPonyo\nToy Story\nThe Nightmare Before Christmas\nFinding Nemo\nWish\nChicken Run: Dawn of the Nugget\nMigration\nThe Lion King\nThe Muppet Christmas Carol\nAladdin\n...plus 152 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {
@@ -57740,7 +57794,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "The New World\n2046\nBrokeback Mountain\nA History of Violence\nCach\u00e9\nMemories of Murder\nKung Fu Hustle\nKiss Kiss Bang Bang\nPulse\nConstantine\n...plus 87 more.\nView the full list on Letterboxd\n.",
+    "review_text": "The New World\n2046\nBrokeback Mountain\nA History of Violence\nCach\u00e9\nMemories of Murder\nKung Fu Hustle\nKiss Kiss Bang Bang\nPulse\nConstantine\n...plus 88 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {
@@ -58712,7 +58766,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "Who Framed Roger Rabbit\nMy Neighbor Totoro\nThe Last Temptation of Christ\nMidnight Run\nDistant Voices, Still Lives\nBeetlejuice\nDie Hard\nA Short Film About Killing\nAkira\nBird\n...plus 44 more.\nView the full list on Letterboxd\n.",
+    "review_text": "Who Framed Roger Rabbit\nMy Neighbor Totoro\nThe Last Temptation of Christ\nMidnight Run\nDistant Voices, Still Lives\nBeetlejuice\nDie Hard\nA Short Film About Killing\nAkira\nBird\n...plus 45 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {

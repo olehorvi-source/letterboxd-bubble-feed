@@ -1,5 +1,95 @@
 [
   {
+    "id": "guid:letterboxd-review-1620839909",
+    "guid": "letterboxd-review-1620839909",
+    "username": "thejoshl",
+    "critic_tier": "primary",
+    "creator_display_name": "Josh Lewis",
+    "film_title": "You Can See Everything",
+    "film_year": 2026,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/thejoshl/film/you-can-see-everything/1/",
+    "watched_date": "2026-12-07",
+    "publication_date": "2026-12-08",
+    "rating": 5.0,
+    "liked": null,
+    "rewatch": true,
+    "review_text": "This review may contain spoilers.\nLook, maybe the answer is actually extremely boring and she's a tea drinker or something, but I found it very amusing on rewatch that one of the first things Fielder tells Seyfried about Holmes when they go back to the rented house is that \"she didn't really drink coffee\" when there is a coffee mug/cup/thermos in front of her in nearly every frame wide enough to see one, some of which she holds/drinks from... Bro was too locked into those crazy eyes to see anything.",
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/6/2/9/4/4/3/1629443-you-can-see-everything-0-600-0-900-crop.jpg?v=84f6724d74"
+  },
+  {
+    "id": "guid:letterboxd-review-1620821200",
+    "guid": "letterboxd-review-1620821200",
+    "username": "bdgrabinski",
+    "critic_tier": "primary",
+    "creator_display_name": "BenDavid Grabinski",
+    "film_title": "Violent Night 2",
+    "film_year": 2026,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/bdgrabinski/film/violent-night-2/1/",
+    "watched_date": "2026-12-07",
+    "publication_date": "2026-12-08",
+    "rating": 5.0,
+    "liked": null,
+    "rewatch": true,
+    "review_text": "Why no fight in Canadian Tire?????",
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/9/7/2/1/8/7/972187-violent-night-2-0-600-0-900-crop.jpg?v=0c9c48693c"
+  },
+  {
+    "id": "guid:letterboxd-review-1620742478",
+    "guid": "letterboxd-review-1620742478",
+    "username": "gemko",
+    "critic_tier": "secondary",
+    "creator_display_name": "Mike D'Angelo",
+    "film_title": "Serpent's Path",
+    "film_year": 2024,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/gemko/film/serpents-path-2024/",
+    "watched_date": "2026-12-03",
+    "publication_date": "2026-12-08",
+    "rating": 2.5,
+    "liked": null,
+    "rewatch": false,
+    "review_text": "49/100\nFar better than the 1998 original until suddenly it's somehow even worse.\n(Rest of the review, along with everything else I write, available via ultra-cheap\nsubscription\n. Seriously, it\u2019s as little as $1 a month and for now that pays my rent.)",
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/0/0/6/0/0/6/1006006-serpents-path-2024-0-600-0-900-crop.jpg?v=0ca9b6416d"
+  },
+  {
+    "id": "guid:letterboxd-watch-1620522295",
+    "guid": "letterboxd-watch-1620522295",
+    "username": "SeanFennessey",
+    "critic_tier": "secondary",
+    "creator_display_name": "Sean Fennessey",
+    "film_title": "28 Years Later: The Bone Temple",
+    "film_year": 2026,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/seanfennessey/film/28-years-later-the-bone-temple/1/",
+    "watched_date": "2026-12-07",
+    "publication_date": "2026-12-07",
+    "rating": 4.0,
+    "liked": null,
+    "rewatch": true,
+    "review_text": null,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/1/5/6/4/0/9/1156409-28-years-later-the-bone-temple-0-600-0-900-crop.jpg?v=131058c6ff"
+  },
+  {
+    "id": "guid:letterboxd-watch-1620510739",
+    "guid": "letterboxd-watch-1620510739",
+    "username": "riotglasses",
+    "critic_tier": "secondary",
+    "creator_display_name": "jourdain searles",
+    "film_title": "East of Eden",
+    "film_year": 2026,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/riotglasses/film/east-of-eden-2026/",
+    "watched_date": "2026-12-07",
+    "publication_date": "2026-12-07",
+    "rating": 4.0,
+    "liked": null,
+    "rewatch": false,
+    "review_text": null,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/6/1/8/1/6/7/1618167-east-of-eden-2026-0-600-0-900-crop.jpg?v=cd89248c1d"
+  },
+  {
     "id": "guid:letterboxd-watch-1619929794",
     "guid": "letterboxd-watch-1619929794",
     "username": "davidlsims",
@@ -52,6 +142,42 @@
     "rewatch": false,
     "review_text": null,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/2/8/3/6/9/1/1283691-focker-in-law-0-600-0-900-crop.jpg?v=a6a9003b74"
+  },
+  {
+    "id": "guid:letterboxd-review-1620431456",
+    "guid": "letterboxd-review-1620431456",
+    "username": "jlalibs",
+    "critic_tier": "primary",
+    "creator_display_name": "Justin LaLiberty",
+    "film_title": "KINKI",
+    "film_year": 2025,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/jlalibs/film/kinki-2025/",
+    "watched_date": "2026-12-07",
+    "publication_date": "2026-12-07",
+    "rating": 4.0,
+    "liked": null,
+    "rewatch": false,
+    "review_text": "even as far as J-horror goes, feels innately cursed, chock full of images that walk the line between eerie found footage and uncanny creepy pasta \u2014 the only moral of any of this is that you really should fear any camera footage that you press play on",
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/2/8/4/2/9/1/1284291-kinki-2025-0-600-0-900-crop.jpg?v=8a064dc9e5"
+  },
+  {
+    "id": "guid:letterboxd-review-1620197238",
+    "guid": "letterboxd-review-1620197238",
+    "username": "jlalibs",
+    "critic_tier": "primary",
+    "creator_display_name": "Justin LaLiberty",
+    "film_title": "The Gallerist",
+    "film_year": 2026,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/jlalibs/film/the-gallerist-2026/",
+    "watched_date": "2026-12-07",
+    "publication_date": "2026-12-07",
+    "rating": 3.0,
+    "liked": null,
+    "rewatch": false,
+    "review_text": "the closest thing Gen-z has to its own\nA Bucket of Blood\n, less concerned with genre beats and more with satirizing the people who would spend a few million dollars on a dead body without realizing it \u2014 could watch Natalie Portman yell at people for 89 minutes any day but the real mvp here is Catherine Zeta Jones, just dominating the screen every second she\u2019s on it",
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/2/6/5/8/1/2/1265812-the-gallerist-2026-0-600-0-900-crop.jpg?v=3f27c93939"
   },
   {
     "id": "guid:letterboxd-review-1620002705",
@@ -162,6 +288,24 @@
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/3/3/3/2/0/3/333203-the-irishman-0-600-0-900-crop.jpg?v=44b0138d78"
   },
   {
+    "id": "guid:letterboxd-review-1620085648",
+    "guid": "letterboxd-review-1620085648",
+    "username": "thejoshl",
+    "critic_tier": "primary",
+    "creator_display_name": "Josh Lewis",
+    "film_title": "Egg! Egg! A Hardboiled Story",
+    "film_year": 1975,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/thejoshl/film/egg-egg-a-hardboiled-story/",
+    "watched_date": "2026-12-06",
+    "publication_date": "2026-12-07",
+    "rating": 3.0,
+    "liked": null,
+    "rewatch": false,
+    "review_text": "An exceptionally weird, dark, tragicomic satire by Swedish comedian turned writer-director Hans Alfredson (father of Tomas!), who's clear personal passion in adapting this unpublished manuscript he had written a few years earlier comes across at the expense of any sort of coherency.\nBroken into two distinct chapters, the first is a greedy capitalist farce with the legendary Max von Sydow as a monstrous patriarch who hates his family and loves his egg empire, the primary product of which appears to be some sort of ass scratching device (?). Most of this part of the film is von Sydow being comically cruel to his wife, hanging around his ridiculous mansion, showing off his\nWilly Wonka\nass Rube Goldberg machine egg factory (complete with an employee musical number where the only lyric is \u201cEgg!\u201d), getting drunk/having sex with female workers in his 70s white fuzz office, and belittling his \u201cstupid\u201d adult son. Who eventually gets sick of his tyranny and (afraid he\u2019s going to end up anything like his father) pulls up to his office in a 1930s car/newspaper boy hat and tries to assassinate him with a wall-mounted family hunting rifle.\nAn act that results in his father (surviving the murder attempt due to medieval armor he wears under his suit??) throwing him into a lake, where the rest of the movie becomes an absurdist \u201cReturn to Earth\u201d fairy tale. The son spends an entire year treading water, experiencing every season of the year, becoming one with nature (including become a green algae looking caveman) and losing his mind (forgetting how to speak, his only friends being various water animals/insects); at one point being stepped on by a kid playing ice hockey on the lake\u2026 It\u2019s honestly insane how suddenly the movie pivots and how hard it commits to being this surrealist, survivalist, supernatural spiritual rebirth where the son (an excellent G\u00f6sta Ekman) is forced to reject the material world and start anew.\nThe actual message regarding industry, war, nature, family, etc. gets a bit muddled down the final stretch, in part because it\u2019s just such an odd mess narratively, but for those that like their movies structurally unruly and filled with silly gags, bizarre musical numbers, weird Oedipal/incest shit, and sociopolitical critiques of the wealthy\u2026 Worth a look! The flashback of the industrialist grandfather somehow killing himself with a stool (which von Sydow describes as, \u201cimpossible, but nonetheless he did it\u2026\u201d with perfect deadpan delivery) killed me. I feel like with a title/poster that better suited what the movie actually is (the original short story was apparently going to be \u201cThe Boy in the Water\u201d) more people might check this out.\nFull discussion coming soon on the podcast\n.",
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/0/4/1/3/1/104131-the-softening-of-the-egg-0-600-0-900-crop.jpg?v=c11a2f8142"
+  },
+  {
     "id": "guid:letterboxd-review-1619602218",
     "guid": "letterboxd-review-1619602218",
     "username": "BrianDuffield",
@@ -232,6 +376,24 @@
     "rewatch": false,
     "review_text": "Pin for president",
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/2/3/0/9/4/23094-pin-0-600-0-900-crop.jpg?v=7267b4d11d"
+  },
+  {
+    "id": "guid:letterboxd-list-90361775",
+    "guid": "letterboxd-list-90361775",
+    "username": "riotglasses",
+    "critic_tier": "secondary",
+    "creator_display_name": "jourdain searles",
+    "film_title": "christopher abbott plays an unhappy husband",
+    "film_year": null,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/riotglasses/list/christopher-abbott-plays-an-unhappy-husband/",
+    "watched_date": null,
+    "publication_date": "2026-12-07",
+    "rating": null,
+    "liked": null,
+    "rewatch": null,
+    "review_text": "The World to Come\nPoor Things\nThe Testament of Ann Lee\nEast of Eden",
+    "poster_url": null
   },
   {
     "id": "guid:letterboxd-watch-1618731742",
@@ -50270,7 +50432,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "In chronological order by screening date\nWe Bury the Dead\nPrimate\nThe Plague\nFather Mother Sister Brother\nMacho Dancer\nMoonglow\n28 Years Later: The Bone Temple\nThe Garden of the Finzi-Continis\nDead Man's Wire\nBlue Velvet\n...plus 236 more.\nView the full list on Letterboxd\n.",
+    "review_text": "In chronological order by screening date\nWe Bury the Dead\nPrimate\nThe Plague\nFather Mother Sister Brother\nMacho Dancer\nMoonglow\n28 Years Later: The Bone Temple\nThe Garden of the Finzi-Continis\nDead Man's Wire\nBlue Velvet\n...plus 237 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {
@@ -50396,7 +50558,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "All of a Sudden\nPossible Love\nNAZA\nBlue Heron\nOnce Upon a Time in Harlem\nThe History of Concrete\nHope\nEverytime\nNirvanna the Band the Show the Movie\nChronovisor\n...plus 248 more.\nView the full list on Letterboxd\n.",
+    "review_text": "All of a Sudden\nPossible Love\nNAZA\nBlue Heron\nOnce Upon a Time in Harlem\nThe History of Concrete\nHope\nEverytime\nNirvanna the Band the Show the Movie\nChronovisor\n...plus 250 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {
@@ -50756,7 +50918,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "(some of these aren\u2019t out yet!)\nThe Wolf of Wall Street\nMarried to the Mob\nThe Landlord\nGo Fish\nRed Rock West\nLooking for Mr. Goodbar\nRed Rooms\nGirl with Hyacinths\nGood Madam\nCharley-One-Eye\n...plus 3 more.\nView the full list on Letterboxd\n.",
+    "review_text": "(some of these aren\u2019t out yet!)\nThe Wolf of Wall Street\nMarried to the Mob\nThe Landlord\nGo Fish\nRed Rock West\nLooking for Mr. Goodbar\nRed Rooms\nGirl with Hyacinths\nGood Madam\nCharley-One-Eye\n...plus 4 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {
@@ -54806,7 +54968,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "13 Slays Till X-Mas\nThe 2nd\nThe Adventure of the Wrong Santa Claus\nAll Is Bright\nAnxious People\nThe Assault\nAssault on VA-33\nBackfire\nBad Santa\nBerlin Syndrome\n...plus 170 more.\nView the full list on Letterboxd\n.",
+    "review_text": "13 Slays Till X-Mas\nThe 2nd\nThe Adventure of the Wrong Santa Claus\nAll Is Bright\nAnxious People\nThe Assault\nAssault on VA-33\nBackfire\nBad Santa\nBerlin Syndrome\n...plus 171 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {
@@ -56030,7 +56192,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "private eyes, reporters and other investigative types\n*not* police procedurals\n13th Child\n51\nAbattoir\nAlone in the Dark\nAngel Heart\nApostle\nAsylum\nThe Awakening\nThe Barbados Project\nBirds of Prey\n...plus 172 more.\nView the full list on Letterboxd\n.",
+    "review_text": "private eyes, reporters and other investigative types\n*not* police procedurals\n13th Child\n51\nAbattoir\nAlone in the Dark\nAngel Heart\nApostle\nAsylum\nThe Awakening\nThe Barbados Project\nBirds of Prey\n...plus 173 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {
@@ -56121,6 +56283,24 @@
     "liked": null,
     "rewatch": null,
     "review_text": "127 Hours\nAjami\nAlice in Wonderland\nAlpha and Omega\nThe American\nAnimal Kingdom\nAnother Year\nThe A-Team\nBabies\nThe Back-Up Plan\n...plus 231 more.\nView the full list on Letterboxd\n.",
+    "poster_url": null
+  },
+  {
+    "id": "guid:letterboxd-list-8615987",
+    "guid": "letterboxd-list-8615987",
+    "username": "riotglasses",
+    "critic_tier": "secondary",
+    "creator_display_name": "jourdain searles",
+    "film_title": "my brand is sad women",
+    "film_year": null,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/riotglasses/list/my-brand-is-sad-women/",
+    "watched_date": null,
+    "publication_date": "2020-06-25",
+    "rating": null,
+    "liked": null,
+    "rewatch": null,
+    "review_text": "They Shoot Horses, Don't They?\nJeanne Dielman, 23, quai du Commerce, 1080 Bruxelles\nOpening Night\nLooking for Mr. Goodbar\nLove Streams\nCloser\nAnnihilation\nRevolutionary Girl Utena: The Movie\nShirley\nThe Hours\n...plus 31 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {
@@ -56714,7 +56894,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "10 Cloverfield Lane\n10 Things I Hate About You\n101 Dalmatians\n12 O'Clock Boys\n12 Years a Slave\n127 Hours\n1408\nThe 15:17 to Paris\n1917\n1982\n...plus 2786 more.\nView the full list on Letterboxd\n.",
+    "review_text": "10 Cloverfield Lane\n10 Things I Hate About You\n101 Dalmatians\n12 O'Clock Boys\n12 Years a Slave\n127 Hours\n1408\nThe 15:17 to Paris\n1917\n1982\n...plus 2787 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {

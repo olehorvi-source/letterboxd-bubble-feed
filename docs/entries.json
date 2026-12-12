@@ -1,5 +1,113 @@
 [
   {
+    "id": "guid:letterboxd-watch-1626462816",
+    "guid": "letterboxd-watch-1626462816",
+    "username": "SeanFennessey",
+    "critic_tier": "secondary",
+    "creator_display_name": "Sean Fennessey",
+    "film_title": "Alfie",
+    "film_year": 1966,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/seanfennessey/film/alfie/",
+    "watched_date": "2026-12-11",
+    "publication_date": "2026-12-12",
+    "rating": null,
+    "liked": null,
+    "rewatch": true,
+    "review_text": null,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/2/2/4/7/42247-alfie-0-600-0-900-crop.jpg?v=22ce88f778"
+  },
+  {
+    "id": "guid:letterboxd-watch-1626295482",
+    "guid": "letterboxd-watch-1626295482",
+    "username": "jlalibs",
+    "critic_tier": "primary",
+    "creator_display_name": "Justin LaLiberty",
+    "film_title": "The Gambler",
+    "film_year": 1974,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/jlalibs/film/the-gambler/1/",
+    "watched_date": "2026-12-11",
+    "publication_date": "2026-12-12",
+    "rating": 4.0,
+    "liked": null,
+    "rewatch": true,
+    "review_text": null,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/2/0/3/9/9/20399-the-gambler-0-600-0-900-crop.jpg?v=d2af2f5b00"
+  },
+  {
+    "id": "guid:letterboxd-review-1626338497",
+    "guid": "letterboxd-review-1626338497",
+    "username": "bdgrabinski",
+    "critic_tier": "primary",
+    "creator_display_name": "BenDavid Grabinski",
+    "film_title": "Vampire in Brooklyn",
+    "film_year": 1995,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/bdgrabinski/film/vampire-in-brooklyn/",
+    "watched_date": "2026-12-11",
+    "publication_date": "2026-12-12",
+    "rating": null,
+    "liked": null,
+    "rewatch": false,
+    "review_text": "That\u2019s a lot of different movies.",
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/4/7/4/5/44745-vampire-in-brooklyn-0-600-0-900-crop.jpg?v=befce000f0"
+  },
+  {
+    "id": "guid:letterboxd-review-1626297461",
+    "guid": "letterboxd-review-1626297461",
+    "username": "BrianDuffield",
+    "critic_tier": "secondary",
+    "creator_display_name": "Brian Duffield",
+    "film_title": "Star Wars: The Force Awakens",
+    "film_year": 2015,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/brianduffield/film/star-wars-the-force-awakens/",
+    "watched_date": "2026-12-11",
+    "publication_date": "2026-12-12",
+    "rating": null,
+    "liked": null,
+    "rewatch": false,
+    "review_text": "First time since theaters I think.",
+    "poster_url": "https://a.ltrbxd.com/resized/sm/upload/t1/n6/d1/k6/g2mqdMU3jaz6uEosF5aqJgbw7e9-0-600-0-900-crop.jpg?v=f105fa4be0"
+  },
+  {
+    "id": "guid:letterboxd-review-1626128523",
+    "guid": "letterboxd-review-1626128523",
+    "username": "brofromanother",
+    "critic_tier": "primary",
+    "creator_display_name": "Adam Nayman",
+    "film_title": "Sicario",
+    "film_year": 2015,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/brofromanother/film/sicario-2015/1/",
+    "watched_date": "2026-12-11",
+    "publication_date": "2026-12-12",
+    "rating": null,
+    "liked": null,
+    "rewatch": true,
+    "review_text": "RewatChed foR Nayman Lenses",
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/9/7/6/2/8/197628-sicario-0-600-0-900-crop.jpg?v=06d4163bb2"
+  },
+  {
+    "id": "guid:letterboxd-review-1626002329",
+    "guid": "letterboxd-review-1626002329",
+    "username": "silentdawn",
+    "critic_tier": "secondary",
+    "creator_display_name": "SilentDawn",
+    "film_title": "Ray Gunn",
+    "film_year": 2026,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/silentdawn/film/ray-gunn/",
+    "watched_date": "2026-12-11",
+    "publication_date": "2026-12-12",
+    "rating": 4.0,
+    "liked": null,
+    "rewatch": false,
+    "review_text": "80\nDrove over an hour to a small town theatre that was randomly showing this. Well worth the trip. It's impossible for me not to be susceptible to Brad Bird's adventurous sense of world-building, Michael Giacchino's jazzy gumshoe OST to keep up the bubbly pace, and Ben Burtt's ray gun/jet pack soundscape to seal the deal. Story is more than a bit well worn (and thematically spread way too thin) but the character dynamics - both private eye professional and under the table romantic - and its gleeful action staging in a retro-futurist environment make for a frequently delightful watch.",
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/8/4/4/9/1/6/844916-ray-gunn-0-600-0-900-crop.jpg?v=fa18cd163d"
+  },
+  {
     "id": "guid:letterboxd-review-1625581456",
     "guid": "letterboxd-review-1625581456",
     "username": "davidlsims",
@@ -5937,7 +6045,7 @@
     "liked": null,
     "rewatch": false,
     "review_text": "finally, something that understands my equal fascination with gothic horror, video games and sex comedies \u2014 there\u2019s nothing else like it",
-    "poster_url": "https://a.ltrbxd.com/resized/film-poster/3/8/9/9/3/2/389932-draculas-angel-0-600-0-900-crop.jpg?v=ff0fa6ae0a"
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/3/8/9/9/3/2/389932-draculas-angel-0-600-0-900-crop.jpg?v=095510f608"
   },
   {
     "id": "guid:letterboxd-watch-1589295201",
@@ -12038,7 +12146,7 @@
     "rating": 3.5,
     "liked": null,
     "rewatch": false,
-    "review_text": "Patrons: search AFI Fest 2026 Day Two",
+    "review_text": "Terminator\nreboot starring Olivia Wilde.",
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/2/9/5/3/4/1329534-behemoth-2026-0-600-0-900-crop.jpg?v=52065abd13"
   },
   {
@@ -12344,7 +12452,7 @@
     "rating": 2.5,
     "liked": null,
     "rewatch": false,
-    "review_text": "Patrons: Search AFI Fest 2026 Day One.",
+    "review_text": "Too much parallel detective action.",
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/5/0/2/3/7/1350237-gentle-monster-0-600-0-900-crop.jpg?v=3a8449b8da"
   },
   {
@@ -12362,7 +12470,7 @@
     "rating": 2.5,
     "liked": null,
     "rewatch": false,
-    "review_text": "Patrons: Search AFI Fest 2026 Day One.",
+    "review_text": "Memorizing lines is actually quite a small part of the rehearsal process. (Admittedly he joined an existing production, but still, those montages.)",
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/6/7/5/9/6/1467596-elsinore-0-600-0-900-crop.jpg?v=858fb58a95"
   },
   {
@@ -50432,7 +50540,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "All of a Sudden\nEverytime\nThe Odyssey\nYou Can See Everything\n28 Years Later: The Bone Temple\nChronovisor\nArtificial\nClub Kid\nBlue Heron\nPossible Love\n...plus 124 more.\nView the full list on Letterboxd\n.",
+    "review_text": "All of a Sudden\nEverytime\nThe Odyssey\nYou Can See Everything\n28 Years Later: The Bone Temple\nChronovisor\nArtificial\nClub Kid\nBlue Heron\nPossible Love\n...plus 125 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {
@@ -51206,7 +51314,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "In chronological order by screening date\nWe Bury the Dead\nPrimate\nThe Plague\nFather Mother Sister Brother\nMacho Dancer\nMoonglow\n28 Years Later: The Bone Temple\nThe Garden of the Finzi-Continis\nDead Man's Wire\nBlue Velvet\n...plus 237 more.\nView the full list on Letterboxd\n.",
+    "review_text": "In chronological order by screening date\nWe Bury the Dead\nPrimate\nThe Plague\nFather Mother Sister Brother\nMacho Dancer\nMoonglow\n28 Years Later: The Bone Temple\nThe Garden of the Finzi-Continis\nDead Man's Wire\nBlue Velvet\n...plus 238 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {
@@ -57668,7 +57776,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "10 Cloverfield Lane\n10 Things I Hate About You\n101 Dalmatians\n12 O'Clock Boys\n12 Years a Slave\n127 Hours\n1408\nThe 15:17 to Paris\n1917\n1982\n...plus 2787 more.\nView the full list on Letterboxd\n.",
+    "review_text": "10 Cloverfield Lane\n10 Things I Hate About You\n101 Dalmatians\n12 O'Clock Boys\n12 Years a Slave\n127 Hours\n1408\nThe 15:17 to Paris\n1917\n1982\n...plus 2788 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {

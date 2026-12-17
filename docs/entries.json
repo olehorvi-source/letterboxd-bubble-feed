@@ -1,5 +1,41 @@
 [
   {
+    "id": "guid:letterboxd-review-1635300551",
+    "guid": "letterboxd-review-1635300551",
+    "username": "jlalibs",
+    "critic_tier": "primary",
+    "creator_display_name": "Justin LaLiberty",
+    "film_title": "Serpent's Path",
+    "film_year": 2024,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/jlalibs/film/serpents-path-2024/",
+    "watched_date": "2026-12-17",
+    "publication_date": "2026-12-17",
+    "rating": 4.0,
+    "liked": null,
+    "rewatch": false,
+    "review_text": "initially more interesting as a formalist exercise than a \"new\" Kiyoshi Kurosawa film as, after all, we have seen this before but we also haven't: unsurprisingly matches the narrative beats of his first attempt at this material but he also trades the intimacy and brutality of the 1998 film for something decidedly robust in its approach to both characters and violence \u2014 low key one of the great remakes and we never saw it coming",
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/0/0/6/0/0/6/1006006-serpents-path-2024-0-600-0-900-crop.jpg?v=0ca9b6416d"
+  },
+  {
+    "id": "guid:letterboxd-watch-1635334517",
+    "guid": "letterboxd-watch-1635334517",
+    "username": "davidlsims",
+    "critic_tier": "secondary",
+    "creator_display_name": "David Sims",
+    "film_title": "Another Woman",
+    "film_year": 1988,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/davidlsims/film/another-woman/",
+    "watched_date": "2026-12-16",
+    "publication_date": "2026-12-17",
+    "rating": 4.0,
+    "liked": null,
+    "rewatch": false,
+    "review_text": null,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/3/7/8/7/0/37870-another-woman-0-600-0-900-crop.jpg?v=5071148630"
+  },
+  {
     "id": "guid:letterboxd-watch-1634509863",
     "guid": "letterboxd-watch-1634509863",
     "username": "jlalibs",
@@ -52,6 +88,24 @@
     "rewatch": true,
     "review_text": "It\u2019s the flashback revealing that the one-legged little girl was firing a gun during the protest that really makes me say Fuck this (superficially entertaining) movie.",
     "poster_url": "https://a.ltrbxd.com/resized/sm/upload/ap/jd/b7/g5/cF0td9IbHKASXxQN4prBiyYmCBO-0-600-0-900-crop.jpg?v=1770921e8e"
+  },
+  {
+    "id": "guid:letterboxd-watch-1635462607",
+    "guid": "letterboxd-watch-1635462607",
+    "username": "davidlsims",
+    "critic_tier": "secondary",
+    "creator_display_name": "David Sims",
+    "film_title": "Downsizing",
+    "film_year": 2017,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/davidlsims/film/downsizing/2/",
+    "watched_date": "2023-12-01",
+    "publication_date": "2026-12-17",
+    "rating": 4.0,
+    "liked": null,
+    "rewatch": true,
+    "review_text": null,
+    "poster_url": "https://a.ltrbxd.com/resized/sm/upload/xr/23/gp/jx/5vVvTa3C5m17SnP4A5HF57XsA5n-0-600-0-900-crop.jpg?v=a11419f9b6"
   },
   {
     "id": "guid:letterboxd-watch-1633881220",
@@ -356,7 +410,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "Killers of the Flower Moon\nThe Wolf of Wall Street\nGoodFellas\nThe Irishman\nAfter Hours\nCasino\nThe Aviator\nThe Age of Innocence\nCape Fear\nThe Last Temptation of Christ\n...plus 68 more.\nView the full list on Letterboxd\n.",
+    "review_text": "Killers of the Flower Moon\nThe Wolf of Wall Street\nGoodFellas\nThe Irishman\nAfter Hours\nCasino\nThe Aviator\nThe Age of Innocence\nCape Fear\nThe Last Temptation of Christ\n...plus 72 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {
@@ -61070,7 +61124,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "Who Framed Roger Rabbit\nMy Neighbor Totoro\nThe Last Temptation of Christ\nMidnight Run\nDistant Voices, Still Lives\nBeetlejuice\nDie Hard\nA Short Film About Killing\nAkira\nBird\n...plus 45 more.\nView the full list on Letterboxd\n.",
+    "review_text": "Who Framed Roger Rabbit\nMy Neighbor Totoro\nThe Last Temptation of Christ\nMidnight Run\nDistant Voices, Still Lives\nBeetlejuice\nDie Hard\nA Short Film About Killing\nAkira\nBird\n...plus 46 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {

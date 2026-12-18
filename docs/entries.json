@@ -1,5 +1,77 @@
 [
   {
+    "id": "guid:letterboxd-watch-1636287203",
+    "guid": "letterboxd-watch-1636287203",
+    "username": "SeanFennessey",
+    "critic_tier": "secondary",
+    "creator_display_name": "Sean Fennessey",
+    "film_title": "Avengers: Doomsday",
+    "film_year": 2026,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/seanfennessey/film/avengers-doomsday/1/",
+    "watched_date": "2026-12-17",
+    "publication_date": "2026-12-18",
+    "rating": null,
+    "liked": null,
+    "rewatch": true,
+    "review_text": null,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/9/0/3/8/8/9/903889-avengers-doomsday-0-600-0-900-crop.jpg?v=200498b411"
+  },
+  {
+    "id": "guid:letterboxd-watch-1636245339",
+    "guid": "letterboxd-watch-1636245339",
+    "username": "thejoshl",
+    "critic_tier": "primary",
+    "creator_display_name": "Josh Lewis",
+    "film_title": "Dune: Part Two",
+    "film_year": 2024,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/thejoshl/film/dune-part-two/2/",
+    "watched_date": "2026-12-17",
+    "publication_date": "2026-12-18",
+    "rating": 4.0,
+    "liked": null,
+    "rewatch": true,
+    "review_text": null,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/6/1/7/4/4/3/617443-dune-part-two-0-600-0-900-crop.jpg?v=cc533700f8"
+  },
+  {
+    "id": "guid:letterboxd-review-1636378469",
+    "guid": "letterboxd-review-1636378469",
+    "username": "BrianDuffield",
+    "critic_tier": "secondary",
+    "creator_display_name": "Brian Duffield",
+    "film_title": "Avengers: Doomsday",
+    "film_year": 2026,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/brianduffield/film/avengers-doomsday/",
+    "watched_date": "2026-12-17",
+    "publication_date": "2026-12-18",
+    "rating": null,
+    "liked": null,
+    "rewatch": false,
+    "review_text": "So in for whatever that goofy next movie brings I guess.",
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/9/0/3/8/8/9/903889-avengers-doomsday-0-600-0-900-crop.jpg?v=200498b411"
+  },
+  {
+    "id": "guid:letterboxd-review-1636011836",
+    "guid": "letterboxd-review-1636011836",
+    "username": "jlalibs",
+    "critic_tier": "primary",
+    "creator_display_name": "Justin LaLiberty",
+    "film_title": "Dune: Part Three",
+    "film_year": 2026,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/jlalibs/film/dune-part-three/",
+    "watched_date": "2026-12-17",
+    "publication_date": "2026-12-17",
+    "rating": 4.0,
+    "liked": null,
+    "rewatch": false,
+    "review_text": "1926: Buster Keaton rides atop a moving train in\nThe General\n, blows everyone\u2019s mind with fear for his life\n2026: the most beautiful people you\u2019ve ever seen ride atop the shai hulud on 70mm IMAX film in\nDune: Part Three\n, fear is the mind killer\na century of cinema full circle, if it wasn\u2019t for the Zimmer brmmmp score, this could function as a silent film",
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/0/5/7/4/6/1/1057461-dune-part-three-0-600-0-900-crop.jpg?v=f577c5b9e7"
+  },
+  {
     "id": "guid:letterboxd-review-1635867066",
     "guid": "letterboxd-review-1635867066",
     "username": "thejoshl",
@@ -52466,7 +52538,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "In chronological order by screening date\nWe Bury the Dead\nPrimate\nThe Plague\nFather Mother Sister Brother\nMacho Dancer\nMoonglow\n28 Years Later: The Bone Temple\nThe Garden of the Finzi-Continis\nDead Man's Wire\nBlue Velvet\n...plus 238 more.\nView the full list on Letterboxd\n.",
+    "review_text": "In chronological order by screening date\nWe Bury the Dead\nPrimate\nThe Plague\nFather Mother Sister Brother\nMacho Dancer\nMoonglow\n28 Years Later: The Bone Temple\nThe Garden of the Finzi-Continis\nDead Man's Wire\nBlue Velvet\n...plus 239 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {
@@ -52592,7 +52664,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "All of a Sudden\nPossible Love\nNAZA\nBlue Heron\nOnce Upon a Time in Harlem\nThe History of Concrete\nHope\nEverytime\nNirvanna the Band the Show the Movie\nChronovisor\n...plus 250 more.\nView the full list on Letterboxd\n.",
+    "review_text": "All of a Sudden\nPossible Love\nNAZA\nBlue Heron\nOnce Upon a Time in Harlem\nThe History of Concrete\nHope\nEverytime\nNirvanna the Band the Show the Movie\nChronovisor\n...plus 251 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {
@@ -53672,7 +53744,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "As requested and voted upon weekly (with a few exceptions for holidays and other busy-ness) since October 2018. Mostly creating this and some related lists because the site's new stats feature will make it easy for me to note stuff like \"this is only the second John Ford film to win, following\nMan Who Shot Liberty Valance.\n\u201d\nDoes not include requests that were randomly selected in a monthly drawing, nor requests that never won the weekly poll but stuck around as an option for so long that I eventually watched/reviewed them anyway.\nBlue Velvet\nThe King of Comedy\nPhantom of the Paradise\nStep Brothers\nMulholland Drive\nCome and See\nThe Long Goodbye\nThe Apartment\nThe Nightmare Before Christmas\nTo Have and Have Not\n...plus 385 more.\nView the full list on Letterboxd\n.",
+    "review_text": "As requested and voted upon weekly (with a few exceptions for holidays and other busy-ness) since October 2018. Mostly creating this and some related lists because the site's new stats feature will make it easy for me to note stuff like \"this is only the second John Ford film to win, following\nMan Who Shot Liberty Valance.\n\u201d\nDoes not include requests that were randomly selected in a monthly drawing, nor requests that never won the weekly poll but stuck around as an option for so long that I eventually watched/reviewed them anyway.\nBlue Velvet\nThe King of Comedy\nPhantom of the Paradise\nStep Brothers\nMulholland Drive\nCome and See\nThe Long Goodbye\nThe Apartment\nThe Nightmare Before Christmas\nTo Have and Have Not\n...plus 386 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {
@@ -58928,7 +59000,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "10 Cloverfield Lane\n10 Things I Hate About You\n101 Dalmatians\n12 O'Clock Boys\n12 Years a Slave\n127 Hours\n1408\nThe 15:17 to Paris\n1917\n1982\n...plus 2788 more.\nView the full list on Letterboxd\n.",
+    "review_text": "10 Cloverfield Lane\n10 Things I Hate About You\n101 Dalmatians\n12 O'Clock Boys\n12 Years a Slave\n127 Hours\n1408\nThe 15:17 to Paris\n1917\n1982\n...plus 2789 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {

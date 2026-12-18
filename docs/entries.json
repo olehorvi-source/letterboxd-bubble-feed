@@ -1,5 +1,41 @@
 [
   {
+    "id": "guid:letterboxd-watch-1636629483",
+    "guid": "letterboxd-watch-1636629483",
+    "username": "brofromanother",
+    "critic_tier": "primary",
+    "creator_display_name": "Adam Nayman",
+    "film_title": "Straight Circle",
+    "film_year": 2025,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/brofromanother/film/straight-circle/",
+    "watched_date": "2026-12-17",
+    "publication_date": "2026-12-18",
+    "rating": null,
+    "liked": null,
+    "rewatch": false,
+    "review_text": null,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/1/1/9/4/2/1311942-straight-circle-0-600-0-900-crop.jpg?v=46663444cd"
+  },
+  {
+    "id": "guid:letterboxd-watch-1636571813",
+    "guid": "letterboxd-watch-1636571813",
+    "username": "davidlsims",
+    "critic_tier": "secondary",
+    "creator_display_name": "David Sims",
+    "film_title": "September",
+    "film_year": 1987,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/davidlsims/film/september/",
+    "watched_date": "2026-12-17",
+    "publication_date": "2026-12-18",
+    "rating": null,
+    "liked": null,
+    "rewatch": false,
+    "review_text": null,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/3/7/8/7/1/37871-september-0-600-0-900-crop.jpg?v=8e5465e506"
+  },
+  {
     "id": "guid:letterboxd-watch-1636287203",
     "guid": "letterboxd-watch-1636287203",
     "username": "SeanFennessey",
@@ -34,6 +70,24 @@
     "rewatch": true,
     "review_text": null,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/6/1/7/4/4/3/617443-dune-part-two-0-600-0-900-crop.jpg?v=cc533700f8"
+  },
+  {
+    "id": "guid:letterboxd-review-1636650387",
+    "guid": "letterboxd-review-1636650387",
+    "username": "thejoshl",
+    "critic_tier": "primary",
+    "creator_display_name": "Josh Lewis",
+    "film_title": "The Only Living Pickpocket in New York",
+    "film_year": 2026,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/thejoshl/film/the-only-living-pickpocket-in-new-york/",
+    "watched_date": "2026-12-17",
+    "publication_date": "2026-12-18",
+    "rating": 3.0,
+    "liked": null,
+    "rewatch": false,
+    "review_text": "When movies used to be old loser criminals walking around real cities in big coats to jazz music while being sad about how their life turned out >>>>>>>\nHits just about every dramatic cliche you possibly could with this sort of thing, and it ultimately leans more charming senior day Sony Pictures Classics caper than Bresson or New Hollywood character study (at least until that ending), but sometimes it's enough to watch good actors confidently play some familiar analog-era notes. Enjoyed hanging out with my buddies Buscemi and Esposito, and Turturro puts some real passion into his outmoded, world-weary street hustler. Shame the script doesn't give them just a bit more to work with beyond old guys being confused about modern technology/business in the digital era, kids these days, etc. Could've used more pickpocketing too. Cozy, breezy way to spend 90s mins though, and doesn't look half bad either. Of all the NYC songs I was expecting to hear as the opening logos hit, LCD Soundsystem caught me off guard.",
+    "poster_url": "https://a.ltrbxd.com/resized/sm/upload/0e/eb/nv/t8/pick-0-600-0-900-crop.jpg?v=e4ffe8cc42"
   },
   {
     "id": "guid:letterboxd-review-1636378469",
@@ -54986,7 +55040,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "For randomization purposes. (Though I guess it might also be useful to my Patreon requesters.)\n10\n101 Reykjavik\nThe 13th Warrior\n18 Again!\n1900\n1969\n200 Cigarettes\n20,000 Leagues Under the Sea\n2010: The Year We Make Contact\nThe 24 Hour Woman\n...plus 2408 more.\nView the full list on Letterboxd\n.",
+    "review_text": "For randomization purposes. (Though I guess it might also be useful to my Patreon requesters.)\n10\n101 Reykjavik\nThe 13th Warrior\n18 Again!\n1900\n1969\n200 Cigarettes\n20,000 Leagues Under the Sea\n2010: The Year We Make Contact\nThe 24 Hour Woman\n...plus 2406 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {
@@ -58226,7 +58280,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "Festival and promo dates not withstanding. Day and date VOD releases count as well as direct-to-streaming titles via Netflix, Hulu, Shudder, etc.\n100 Feet\n100 Tears\n11:11\n11/11/11\n12 Feet Deep\n12 Hour Shift\n13 Demons\n13 Eerie\n13 Hours in a Warehouse\n13 Seconds\n...plus 3011 more.\nView the full list on Letterboxd\n.",
+    "review_text": "Festival and promo dates not withstanding. Day and date VOD releases count as well as direct-to-streaming titles via Netflix, Hulu, Shudder, etc.\n100 Feet\n100 Tears\n11:11\n11/11/11\n12 Feet Deep\n12 Hour Shift\n13 Demons\n13 Eerie\n13 Hours in a Warehouse\n13 Seconds\n...plus 3012 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {
@@ -59468,7 +59522,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "Depictions of sex work in narrative and documentary. Not all are positive. Need to be predominantly about sex work/workers.\npresented chronologically\nAnny - Story of a Prostitute\nTraffic in Souls\nProstitution\nThe Red Kimona\nNana\nProstitute\nPandora's Box\nDiary of a Lost Girl\nQueen Kelly\nParty Girl\n...plus 1388 more.\nView the full list on Letterboxd\n.",
+    "review_text": "Depictions of sex work in narrative and documentary. Not all are positive. Need to be predominantly about sex work/workers.\npresented chronologically\nAnny - Story of a Prostitute\nTraffic in Souls\nProstitution\nThe Red Kimona\nNana\nProstitute\nPandora's Box\nDiary of a Lost Girl\nQueen Kelly\nParty Girl\n...plus 1389 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {

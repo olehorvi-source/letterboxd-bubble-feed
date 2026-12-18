@@ -1,5 +1,59 @@
 [
   {
+    "id": "guid:letterboxd-watch-1637212060",
+    "guid": "letterboxd-watch-1637212060",
+    "username": "davidlsims",
+    "critic_tier": "secondary",
+    "creator_display_name": "David Sims",
+    "film_title": "The Hitch-Hiker",
+    "film_year": 1953,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/davidlsims/film/the-hitch-hiker/",
+    "watched_date": "2026-12-18",
+    "publication_date": "2026-12-18",
+    "rating": 4.0,
+    "liked": null,
+    "rewatch": false,
+    "review_text": null,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/2/3/5/7/0/23570-the-hitch-hiker-0-600-0-900-crop.jpg?v=b48e1573f5"
+  },
+  {
+    "id": "guid:letterboxd-review-1637355977",
+    "guid": "letterboxd-review-1637355977",
+    "username": "jlalibs",
+    "critic_tier": "primary",
+    "creator_display_name": "Justin LaLiberty",
+    "film_title": "Avengers: Doomsday",
+    "film_year": 2026,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/jlalibs/film/avengers-doomsday/",
+    "watched_date": "2026-12-18",
+    "publication_date": "2026-12-18",
+    "rating": 1.0,
+    "liked": null,
+    "rewatch": false,
+    "review_text": "it\u2019s a remarkable feat to take some of the most iconic pop culture characters, with over a half century of source material, and turn something in this soulless, just an endless barrage of vignettes where everyone is relegated to poorly choreographed fight scenes and their dialogue is comprised of quips that have less to do with narrative than they do beats of fan service \u2014 the discourse around this has inevitably pitted film critics against \u201cfans\u201d but they can be one and the same, the fans deserve better as do the characters on screen and we know it can be done, which makes an exercise this empty all the more frustrating; start rejecting slop and demanding more, it doesn\u2019t have to be like this",
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/9/0/3/8/8/9/903889-avengers-doomsday-0-600-0-900-crop.jpg?v=200498b411"
+  },
+  {
+    "id": "guid:letterboxd-review-1637349367",
+    "guid": "letterboxd-review-1637349367",
+    "username": "thejoshl",
+    "critic_tier": "primary",
+    "creator_display_name": "Josh Lewis",
+    "film_title": "Victorian Psycho",
+    "film_year": 2026,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/thejoshl/film/victorian-psycho/",
+    "watched_date": "2026-12-18",
+    "publication_date": "2026-12-18",
+    "rating": 2.0,
+    "liked": null,
+    "rewatch": false,
+    "review_text": "The basic concept of the governess from\nThe Innocents\ngoing Ted Bundy mode is fun, and credit to Maika she really goes for it. Unfortunately I found how this went about satirically navigating those tones and trying to be eccentric in terms of style quite annoying after awhile. There's only so many times the handsome period drama pastiche aesthetics can suddenly, violently go \"but wait... she's crazy as hell!\" before the shock wears off and it just gets a bit exhausting. But I didn't really care for\nPearl\neither, so milage may vary.",
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/2/6/5/1/9/4/1265194-victorian-psycho-0-600-0-900-crop.jpg?v=9eaa5d517f"
+  },
+  {
     "id": "guid:letterboxd-watch-1636629483",
     "guid": "letterboxd-watch-1636629483",
     "username": "brofromanother",
@@ -70,6 +124,24 @@
     "rewatch": true,
     "review_text": null,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/6/1/7/4/4/3/617443-dune-part-two-0-600-0-900-crop.jpg?v=cc533700f8"
+  },
+  {
+    "id": "guid:letterboxd-review-1637377923",
+    "guid": "letterboxd-review-1637377923",
+    "username": "silentdawn",
+    "critic_tier": "secondary",
+    "creator_display_name": "SilentDawn",
+    "film_title": "Avengers: Doomsday",
+    "film_year": 2026,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/silentdawn/film/avengers-doomsday/",
+    "watched_date": "2026-12-17",
+    "publication_date": "2026-12-18",
+    "rating": 1.0,
+    "liked": null,
+    "rewatch": false,
+    "review_text": "18\nHonestly? Not all that different from your usual MCU mediocrity. It's just particularly sloppy because this is doing tons of on-the-fly narrative set-up while trying to also keep up the fleeting momentum of an Avengers Assemble blockbuster. Blatantly obvious that it's been Frankenstein'd to hell and back. Script is mostly comprised of characters spouting clunky exposition and explaining their own relationships to one another. Looks like total dogshit but that's not surprising in the slightest. Don't really have any 'thoughts' on this movie beyond explaining the obvious: that it's weightless, ugly, miserable garbage which attempts to distract from an immense level of cynicism and its grand corporate desire to sustain itself by any means necessary.",
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/9/0/3/8/8/9/903889-avengers-doomsday-0-600-0-900-crop.jpg?v=200498b411"
   },
   {
     "id": "guid:letterboxd-review-1636650387",
@@ -52592,7 +52664,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "In chronological order by screening date\nWe Bury the Dead\nPrimate\nThe Plague\nFather Mother Sister Brother\nMacho Dancer\nMoonglow\n28 Years Later: The Bone Temple\nThe Garden of the Finzi-Continis\nDead Man's Wire\nBlue Velvet\n...plus 239 more.\nView the full list on Letterboxd\n.",
+    "review_text": "In chronological order by screening date\nWe Bury the Dead\nPrimate\nThe Plague\nFather Mother Sister Brother\nMacho Dancer\nMoonglow\n28 Years Later: The Bone Temple\nThe Garden of the Finzi-Continis\nDead Man's Wire\nBlue Velvet\n...plus 240 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {
@@ -52718,7 +52790,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "All of a Sudden\nPossible Love\nNAZA\nBlue Heron\nOnce Upon a Time in Harlem\nThe History of Concrete\nHope\nEverytime\nNirvanna the Band the Show the Movie\nChronovisor\n...plus 251 more.\nView the full list on Letterboxd\n.",
+    "review_text": "All of a Sudden\nPossible Love\nNAZA\nBlue Heron\nOnce Upon a Time in Harlem\nThe History of Concrete\nHope\nEverytime\nNirvanna the Band the Show the Movie\nChronovisor\n...plus 252 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {
@@ -59054,7 +59126,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "10 Cloverfield Lane\n10 Things I Hate About You\n101 Dalmatians\n12 O'Clock Boys\n12 Years a Slave\n127 Hours\n1408\nThe 15:17 to Paris\n1917\n1982\n...plus 2789 more.\nView the full list on Letterboxd\n.",
+    "review_text": "10 Cloverfield Lane\n10 Things I Hate About You\n101 Dalmatians\n12 O'Clock Boys\n12 Years a Slave\n127 Hours\n1408\nThe 15:17 to Paris\n1917\n1982\n...plus 2790 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {

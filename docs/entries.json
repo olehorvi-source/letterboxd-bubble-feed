@@ -1,5 +1,41 @@
 [
   {
+    "id": "guid:letterboxd-watch-1639677109",
+    "guid": "letterboxd-watch-1639677109",
+    "username": "jlalibs",
+    "critic_tier": "primary",
+    "creator_display_name": "Justin LaLiberty",
+    "film_title": "Armour of God",
+    "film_year": 1986,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/jlalibs/film/armour-of-god/1/",
+    "watched_date": "2026-12-19",
+    "publication_date": "2026-12-19",
+    "rating": 3.5,
+    "liked": null,
+    "rewatch": true,
+    "review_text": null,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/5/7/2/6/45726-armour-of-god-0-600-0-900-crop.jpg?v=528038521e"
+  },
+  {
+    "id": "guid:letterboxd-watch-1639656187",
+    "guid": "letterboxd-watch-1639656187",
+    "username": "davidlsims",
+    "critic_tier": "secondary",
+    "creator_display_name": "David Sims",
+    "film_title": "The Bigamist",
+    "film_year": 1953,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/davidlsims/film/the-bigamist/",
+    "watched_date": "2026-12-19",
+    "publication_date": "2026-12-19",
+    "rating": 4.0,
+    "liked": null,
+    "rewatch": false,
+    "review_text": null,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/6/1/3/6/3/61363-the-bigamist-0-600-0-900-crop.jpg?v=5f18042d9c"
+  },
+  {
     "id": "guid:letterboxd-watch-1639038771",
     "guid": "letterboxd-watch-1639038771",
     "username": "riotglasses",
@@ -29,11 +65,29 @@
     "letterboxd_entry_url": "https://letterboxd.com/riotglasses/film/la-gradiva/",
     "watched_date": "2026-12-19",
     "publication_date": "2026-12-19",
-    "rating": null,
+    "rating": 4.0,
     "liked": null,
     "rewatch": false,
     "review_text": null,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/0/4/1/1/3/9/1041139-la-gradiva-0-600-0-900-crop.jpg?v=c4e64935fa"
+  },
+  {
+    "id": "guid:letterboxd-review-1639559217",
+    "guid": "letterboxd-review-1639559217",
+    "username": "jlalibs",
+    "critic_tier": "primary",
+    "creator_display_name": "Justin LaLiberty",
+    "film_title": "Cyclops",
+    "film_year": 1987,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/jlalibs/film/cyclops-1987/",
+    "watched_date": "2026-12-19",
+    "publication_date": "2026-12-19",
+    "rating": 4.0,
+    "liked": null,
+    "rewatch": false,
+    "review_text": "starts out as medical anxiety cinema before turning into a practical gore assault,\nTetsuo\nif it was a colorful splatter movie \u2014 more movies should be this gross\nand\nunder an hour long",
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/6/1/9/9/6/161996-cyclops-0-600-0-900-crop.jpg?v=bb1d47b1c8"
   },
   {
     "id": "guid:letterboxd-watch-1638757795",
@@ -52880,7 +52934,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "His Motorbike, Her Island\nLooking for an Angel\nThe Erotomaniac Daimyo\nMacho Dancer\nTop Stripper\nFolies Meurtri\u00e8res\nUnderworld Beauty\nA Tale of Sorrow and Sadness\nSympathy for the Underdog\nBohachi Bushido: Code of the Forgotten Eight\n...plus 111 more.\nView the full list on Letterboxd\n.",
+    "review_text": "His Motorbike, Her Island\nLooking for an Angel\nThe Erotomaniac Daimyo\nMacho Dancer\nTop Stripper\nFolies Meurtri\u00e8res\nUnderworld Beauty\nA Tale of Sorrow and Sadness\nSympathy for the Underdog\nBohachi Bushido: Code of the Forgotten Eight\n...plus 112 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {
@@ -54158,7 +54212,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "Summer of Sam\nBeau Travail\nBamboozled\nDead Presidents\nHoly Motors\nSaint Omer\nVelvet Goldmine\nWorking Girls\nElvis\nHappiness\n...plus 148 more.\nView the full list on Letterboxd\n.",
+    "review_text": "Summer of Sam\nBeau Travail\nBamboozled\nDead Presidents\nHoly Motors\nSaint Omer\nVelvet Goldmine\nWorking Girls\nElvis\nHappiness\n...plus 152 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {
@@ -55112,7 +55166,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "current and past obsessions/deviations, most of which have no other (or sensible) place\n1941\n3:15 the Moment of Truth\nThe 69th Sense\n8 Heads in a Duffel Bag\nAdrenalin: Fear the Rush\nAlice in Wonderland: An X-Rated Musical Fantasy\nAlien Autopsy: (Fact or Fiction?)\nThe Alien Factor\nAliens: Ride at the Speed of Fright\nAlphabet City\n...plus 597 more.\nView the full list on Letterboxd\n.",
+    "review_text": "current and past obsessions/deviations, most of which have no other (or sensible) place\n1941\n3:15 the Moment of Truth\nThe 69th Sense\n8 Heads in a Duffel Bag\nAdrenalin: Fear the Rush\nAlice in Wonderland: An X-Rated Musical Fantasy\nAlien Autopsy: (Fact or Fiction?)\nThe Alien Factor\nAliens: Ride at the Speed of Fright\nAlphabet City\n...plus 598 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {
@@ -57110,7 +57164,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "10 to Midnight\n100 Years of Japanese Cinema\n12 Angry Men\n13 Hours: The Secret Soldiers of Benghazi\nThe 14 Amazons\n16 Blocks\n1941\n2 Fast 2 Furious\n2 or 3 Things I Know About Her\n2001: A Space Odyssey\n...plus 3839 more.\nView the full list on Letterboxd\n.",
+    "review_text": "10 to Midnight\n100 Years of Japanese Cinema\n12 Angry Men\n13 Hours: The Secret Soldiers of Benghazi\nThe 14 Amazons\n16 Blocks\n1941\n2 Fast 2 Furious\n2 or 3 Things I Know About Her\n2001: A Space Odyssey\n...plus 3853 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {
@@ -57686,7 +57740,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "critically reviled, underseen, rarely canonized, etc\n3:15 the Moment of Truth\n52 Pick-Up\n8 Million Ways to Die\nAction U.S.A.\nAlien Nation\nAlley Cat\nAlligator\nAlone in the Dark\nAlphabet City\nAmerican Hunter\n...plus 274 more.\nView the full list on Letterboxd\n.",
+    "review_text": "critically reviled, underseen, rarely canonized, etc\n3:15 the Moment of Truth\n52 Pick-Up\n8 Million Ways to Die\nAction U.S.A.\nAlien Nation\nAlley Cat\nAlligator\nAlone in the Dark\nAlphabet City\nAmerican Hunter\n...plus 275 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {
@@ -57794,7 +57848,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "1981 - 1996\nartful, strange, genre, transgressive, ordinary/unordinary, good/bad\nhighly personal but perhaps relatable\nScanners\nNightdreams\nAmerican Pop\nThief\nExcalibur\nThe Decline of Western Civilization\nPolyester\nPossession\nClash of the Titans\nBlow Out\n...plus 387 more.\nView the full list on Letterboxd\n.",
+    "review_text": "1981 - 1996\nartful, strange, genre, transgressive, ordinary/unordinary, good/bad\nhighly personal but perhaps relatable\nScanners\nNightdreams\nAmerican Pop\nThief\nExcalibur\nThe Decline of Western Civilization\nPolyester\nPossession\nClash of the Titans\nBlow Out\n...plus 388 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {
@@ -59108,7 +59162,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "chronological order\nonly including films i've watched/re-watched since joining letterboxd in 2012\nThe Cabinet of Dr. Caligari\nH\u00e4xan\nThe Passion of Joan of Arc\nScarface\nVampyr\nThe Old Dark House\nTrouble in Paradise\nThe Invisible Man\nMake Way for Tomorrow\nBringing Up Baby\n...plus 1830 more.\nView the full list on Letterboxd\n.",
+    "review_text": "chronological order\nonly including films i've watched/re-watched since joining letterboxd in 2012\nThe Cabinet of Dr. Caligari\nH\u00e4xan\nThe Passion of Joan of Arc\nScarface\nVampyr\nThe Old Dark House\nTrouble in Paradise\nThe Invisible Man\nMake Way for Tomorrow\nBringing Up Baby\n...plus 1831 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {
@@ -61556,7 +61610,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "10 to Midnight\n101 Reykjavik\n15 Minutes\n1941\n28 Years Later\n28 Years Later: The Bone Temple\n3 from Hell\n300\n3000 Miles to Graceland\n31\n...plus 2129 more.\nView the full list on Letterboxd\n.",
+    "review_text": "10 to Midnight\n101 Reykjavik\n15 Minutes\n1941\n28 Years Later\n28 Years Later: The Bone Temple\n3 from Hell\n300\n3000 Miles to Graceland\n31\n...plus 2130 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {

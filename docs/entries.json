@@ -1,5 +1,23 @@
 [
   {
+    "id": "guid:letterboxd-watch-1641574892",
+    "guid": "letterboxd-watch-1641574892",
+    "username": "jlalibs",
+    "critic_tier": "primary",
+    "creator_display_name": "Justin LaLiberty",
+    "film_title": "Friday",
+    "film_year": 1995,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/jlalibs/film/friday/8/",
+    "watched_date": "2026-12-20",
+    "publication_date": "2026-12-20",
+    "rating": 5.0,
+    "liked": null,
+    "rewatch": true,
+    "review_text": null,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/6/0/4/0/46040-friday-0-600-0-900-crop.jpg?v=c18c808736"
+  },
+  {
     "id": "guid:letterboxd-watch-1640980542",
     "guid": "letterboxd-watch-1640980542",
     "username": "SeanFennessey",
@@ -16,6 +34,24 @@
     "rewatch": false,
     "review_text": null,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/9/2/1/0/8/0/921080-queen-at-sea-0-600-0-900-crop.jpg?v=0aa37452ea"
+  },
+  {
+    "id": "guid:letterboxd-review-1641615949",
+    "guid": "letterboxd-review-1641615949",
+    "username": "silentdawn",
+    "critic_tier": "secondary",
+    "creator_display_name": "SilentDawn",
+    "film_title": "Pacific Rim",
+    "film_year": 2013,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/silentdawn/film/pacific-rim/1/",
+    "watched_date": "2026-12-19",
+    "publication_date": "2026-12-20",
+    "rating": 4.0,
+    "liked": null,
+    "rewatch": true,
+    "review_text": "80\nTheatrical rep screening went absolutely crazy. Awesome movie about canceling the apocalypse. Best Kaiju action this century, I'd reckon.",
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/2/5/0/8/52508-pacific-rim-0-600-0-900-crop.jpg?v=f8a975b8cc"
   },
   {
     "id": "guid:letterboxd-review-1640860985",

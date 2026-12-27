@@ -1,5 +1,41 @@
 [
   {
+    "id": "guid:letterboxd-review-1657265582",
+    "guid": "letterboxd-review-1657265582",
+    "username": "SeanFennessey",
+    "critic_tier": "secondary",
+    "creator_display_name": "Sean Fennessey",
+    "film_title": "Luca",
+    "film_year": 2021,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/seanfennessey/film/luca-2021/1/",
+    "watched_date": "2026-12-26",
+    "publication_date": "2026-12-27",
+    "rating": 3.5,
+    "liked": null,
+    "rewatch": true,
+    "review_text": "So happy to see this on the big screen in 3D at The Academy Museum. It\u2019s Dino Risi\u2019s Ratatouille by way of Y Tu Mama Tambien. Has more Pixar magic than I remembered when I first saw it on a couch at home.",
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/3/8/7/2/2/438722-luca-0-600-0-900-crop.jpg?v=dded0b1863"
+  },
+  {
+    "id": "guid:letterboxd-watch-1657145367",
+    "guid": "letterboxd-watch-1657145367",
+    "username": "riotglasses",
+    "critic_tier": "secondary",
+    "creator_display_name": "jourdain searles",
+    "film_title": "Werwulf",
+    "film_year": 2026,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/riotglasses/film/werwulf/",
+    "watched_date": "2026-12-26",
+    "publication_date": "2026-12-26",
+    "rating": null,
+    "liked": null,
+    "rewatch": false,
+    "review_text": null,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/0/1/6/2/2/1301622-werwulf-0-600-0-900-crop.jpg?v=4e6ed23ff0"
+  },
+  {
     "id": "guid:letterboxd-watch-1656457998",
     "guid": "letterboxd-watch-1656457998",
     "username": "theolejake",
@@ -34,6 +70,42 @@
     "rewatch": true,
     "review_text": null,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/6/2/3/1/46231-the-muppet-christmas-carol-0-600-0-900-crop.jpg?v=f16d842c57"
+  },
+  {
+    "id": "guid:letterboxd-review-1656995233",
+    "guid": "letterboxd-review-1656995233",
+    "username": "bdgrabinski",
+    "critic_tier": "primary",
+    "creator_display_name": "BenDavid Grabinski",
+    "film_title": "Midnight in the Garden of Good and Evil",
+    "film_year": 1997,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/bdgrabinski/film/midnight-in-the-garden-of-good-and-evil/",
+    "watched_date": "2026-12-26",
+    "publication_date": "2026-12-26",
+    "rating": null,
+    "liked": null,
+    "rewatch": false,
+    "review_text": "\u201cTwo tears in a bucket, motherfuck it.\u201d\nMade a list of every major Eastwood movie (as director or actor) I still need to watch. Somehow it\u2019s 30 movies. Started with this one. Hell of a start!! Very good!!\nLady Chablis!!!",
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/7/8/6/4/47864-midnight-in-the-garden-of-good-and-evil-0-600-0-900-crop.jpg?v=49badc3e25"
+  },
+  {
+    "id": "guid:letterboxd-review-1656869822",
+    "guid": "letterboxd-review-1656869822",
+    "username": "silentdawn",
+    "critic_tier": "secondary",
+    "creator_display_name": "SilentDawn",
+    "film_title": "Chronovisor",
+    "film_year": 2026,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/silentdawn/film/chronovisor/",
+    "watched_date": "2026-12-26",
+    "publication_date": "2026-12-26",
+    "rating": 4.5,
+    "liked": null,
+    "rewatch": false,
+    "review_text": "90\nLike a hushed secret, or a letter slipped under the door late at night.\nThe Da Vinci Code\nchopped and screwed. A film which presents its revelations, detours, and dead ends with a determined level of tunnel vision. The academic becomes the treasure hunter. The text is everything, it begins and ends with the source, but what happens when - finally, unambiguously - you're confronted with the truth? Research as a rabbit hole of manufactured self. An analog transmission from the beyond. If you're with the movie in all its tactile forms of paper cuts and mountains of documents and VHS reconstruction - the final ten minutes will scare you silly.",
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/4/6/7/7/8/4/1467784-chronovisor-0-600-0-900-crop.jpg?v=50c00b9581"
   },
   {
     "id": "guid:letterboxd-review-1656688018",
@@ -680,7 +752,7 @@
     "rating": 4.0,
     "liked": null,
     "rewatch": false,
-    "review_text": "\u201cTo Love is to Suffre,\u201d or\nHard to be a Dog\n. As someone who has at times been suspicious of Robert Eggers\u2019 obsessively historically researched Ye Olde myths brand of folk-horror as gorgeous aesthetic fetish objects first, whatever else second\u2026 the early, word-of-mouth \u201cextreme cinema\u201d allegations surrounding this one piqued my curiosity and rose it to appointment Christmas Eve viewing. And honestly? I think it might be the most impressed I\u2019ve been with him.\nEggers\u2019 fealty to old-fashioned horror stories means his take on\nThe Wolf Man\nis more tragic character transformation melodrama at heart than supernatural creature feature, but unlike the classiness you might find in a 1940s Lon Chaney Jr. Universal production (or from a film where actors spew Middle English at one another like it\u2019s Shakespeare), Egger\u2019s equal fealty to medieval history realism and a rigorous formal control/tonal darkness/unflinching approach to such grim subject matter (\u00e0 la idk\nCome and See\n, or Haneke?) means this is about as depraved and filthy feeling a take on this material that\u2019s ever been attempted, if not exactly the graphic \u201ctorture/misery porn\u201d some are declaring. The highly touted commitment to the grimy immersion of dragging us through all the ground-level mud and blood (with some assists by vomit, piss and shit!) is certainly accurate, but even more shocking than any of the unpleasant, uncomfortable defiling done to its deformed peasants is the legitimate dread and despair with which it is deliberately doled out. There will be some I think disappointed that this doesn\u2019t really operate all that much like a \u201cfun\u201d or satisfying monster movie, with the transformations and creature FX setpieces often obscured by distance, framing or shadows, and (for narrative reasons) formally constructed like these short moody bursts of subjective, disorienting blackout nightmares that we are shown the brutal aftermaths of the next morning. Personally I was really taken with how this sidesteps some of the usual lore and structure and tension for this feeling of a doomed infection that\u2019s already taken hold.\nAaron Taylor-Johnson\u2019s \u201cMan\u201d is naked, feral and mute right from the opening frame, having already angrily chosen to make a Faustian bargain to inflict vengeful violence on a perverted, corrupt world of man and damned himself to a tortured, loveless existence. The rabid, contorted, anguished performance ATJ gives in order to convey this all physically is the finest work he\u2019s ever done as an actor. Eggers (and co-writer Sjon) proceed to send him on a number of detours mean to distract: his attempt to have a normal primitive daily peasant life with Lily Rose-Depp\u2019s cleft-lipped \u201cWoman\u201d and their children, his memories of the religious/sexual childhood trauma + occultism/satanism that made him the way he is, his recruitment into (an apparently documented) king-commanded campaign to systematically eliminate the wolves terrorizing all of England\u2019s sheep population led by Willem Dafoe\u2019s \u201cOld Hunter\u201d. Each collapsing into the other in this hypnotic, slow-burn feel-bad fashion that feels like the predestined parade of vile sights, sounds and smells will never end. And yet despite all the sexual violence, rotten corpses, various body fluids/dismemberments, none of it comes across as suffering for the sake of it, but from a place of sincerely felt agony. An attempt to go into the dark, hellish woods and make sense of how we have born witness to and inflicted these horrors on each other through history, and then dressed them in myth as both heightened storytelling method and coping mechanism.\nAll of this ultimately leading to what has to be the most ruthlessly bleak and appalling endings a movie that cost this much money and played on this many screens has ever had. One that shares an ambiguously supernatural perspective on this legend as seen in Lucas Cranach\u2019s \u201c\nThe Werewolf or the Cannibal\n\u201d and refuses to allow its monster fable to be a clean out for the horrors of man.\nNayman\n\u2019s comparison to\nKill List\nis a spot on for literal reasons, but also in the sense that I haven\u2019t seen a movie in some time that replicates its specific vibe of feeling a little too graphic and sadistic for an arthouse crowd, a little too patient and pretentious for a genre crowd, yet in this perfect middle ground of miserable and symbolic that I personally find very upsetting and affecting.",
+    "review_text": "\u201cTo Love is to Suffre,\u201d or\nHard to be a Dog\n. As someone who has at times been suspicious of Robert Eggers\u2019 obsessively historically researched Ye Olde myths brand of folk-horror as gorgeous aesthetic fetish objects first, whatever else second\u2026 the early, word-of-mouth \u201cextreme cinema\u201d allegations surrounding this one piqued my curiosity and rose it to appointment Christmas Eve viewing. And honestly? I think it might be the most impressed I\u2019ve been with him.\nEggers\u2019 fealty to old-fashioned horror stories means his take on\nThe Wolf Man\nis more tragic character transformation melodrama at heart than supernatural creature feature, but unlike the classiness you might find in a 1940s Lon Chaney Jr. Universal production (or from a film where actors spew Middle English at one another like it\u2019s Shakespeare), Egger\u2019s equal fealty to medieval history realism and a rigorous formal control/tonal darkness/unflinching approach to such grim subject matter (\u00e0 la idk\nCome and See\n, or Haneke?) means this is about as depraved and filthy feeling a take on this material that\u2019s ever been attempted, if not exactly the graphic \u201ctorture/misery porn\u201d some are declaring. The highly touted commitment to the grimy immersion of dragging us through all the ground-level mud and blood (with some assists by vomit, piss and shit!) is certainly accurate, but even more shocking than any of the unpleasant, uncomfortable defiling done to its deformed peasants is the legitimate dread and despair with which it is deliberately doled out. There will be some I think disappointed that this doesn\u2019t really operate all that much like a \u201cfun\u201d or satisfying monster movie, with the transformations and creature FX setpieces often obscured by distance, framing or shadows, and (for narrative reasons) formally constructed like these short moody bursts of subjective, disorienting blackout nightmares that we are shown the brutal aftermaths of the next morning. Personally I was really taken with how this sidesteps some of the usual lore and structure and tension for this feeling of a doomed infection that\u2019s already taken hold.\nAaron Taylor-Johnson\u2019s \u201cMan\u201d is butt ass naked, feral and mute right from the opening frame, having already angrily chosen to make a Faustian bargain to inflict vengeful violence on a perverted, corrupt world of man and damned himself to a tortured, loveless existence. The rabid, contorted, anguished performance ATJ gives in order to convey this all physically is the finest work he\u2019s ever done as an actor. Eggers (and co-writer Sjon) proceed to send him on a number of detours mean to distract: his attempt to have a normal primitive daily peasant life with Lily Rose-Depp\u2019s cleft-lipped \u201cWoman\u201d and their children, his memories of the religious/sexual childhood trauma + occultism/satanism that made him the way he is, his recruitment into (an apparently documented) king-commanded campaign to systematically eliminate the wolves terrorizing all of England\u2019s sheep population led by Willem Dafoe\u2019s \u201cOld Hunter\u201d. Each collapsing into the other in this hypnotic, slow-burn feel-bad fashion that feels like the predestined parade of vile sights, sounds and smells will never end. And yet despite all the sexual violence, rotten corpses, various body fluids/dismemberments, none of it comes across as suffering for the sake of it, but from a place of sincerely felt agony. An attempt to go into the dark, hellish woods and make sense of how we have born witness to and inflicted these horrors on each other through history, and then dressed them in myth as both heightened storytelling method and coping mechanism.\nAll of this ultimately leading to what has to be the most ruthlessly bleak and appalling endings a movie that cost this much money and played on this many screens has ever had. One that shares an ambiguously supernatural perspective on this legend as seen in Lucas Cranach\u2019s \u201c\nThe Werewolf or the Cannibal\n\u201d and refuses to allow its monster fable to be a clean out for the horrors of man.\nNayman\n\u2019s comparison to\nKill List\nis a spot on for literal reasons, but also in the sense that I haven\u2019t seen a movie in some time that replicates its specific vibe of feeling a little too graphic and sadistic for an arthouse crowd, a little too patient and pretentious for a genre crowd, yet in this perfect middle ground of miserable and symbolic that I personally find very upsetting and affecting.",
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/0/1/6/2/2/1301622-werwulf-0-600-0-900-crop.jpg?v=4e6ed23ff0"
   },
   {
@@ -3164,7 +3236,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "Killers of the Flower Moon\nThe Wolf of Wall Street\nGoodFellas\nThe Irishman\nAfter Hours\nCasino\nThe Aviator\nThe Age of Innocence\nCape Fear\nThe Last Temptation of Christ\n...plus 79 more.\nView the full list on Letterboxd\n.",
+    "review_text": "Killers of the Flower Moon\nThe Wolf of Wall Street\nGoodFellas\nThe Irishman\nAfter Hours\nCasino\nThe Aviator\nThe Age of Innocence\nCape Fear\nThe Last Temptation of Christ\n...plus 85 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {
@@ -56822,7 +56894,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "In chronological order, give or take an oversight derived from parental brain leakage.\nPonyo\nToy Story\nThe Nightmare Before Christmas\nFinding Nemo\nWish\nChicken Run: Dawn of the Nugget\nMigration\nThe Lion King\nThe Muppet Christmas Carol\nAladdin\n...plus 152 more.\nView the full list on Letterboxd\n.",
+    "review_text": "In chronological order, give or take an oversight derived from parental brain leakage.\nPonyo\nToy Story\nThe Nightmare Before Christmas\nFinding Nemo\nWish\nChicken Run: Dawn of the Nugget\nMigration\nThe Lion King\nThe Muppet Christmas Carol\nAladdin\n...plus 155 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {

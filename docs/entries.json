@@ -1,5 +1,59 @@
 [
   {
+    "id": "guid:letterboxd-watch-1660895085",
+    "guid": "letterboxd-watch-1660895085",
+    "username": "riotglasses",
+    "critic_tier": "secondary",
+    "creator_display_name": "jourdain searles",
+    "film_title": "Her Private Hell",
+    "film_year": 2026,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/riotglasses/film/her-private-hell-2026/1/",
+    "watched_date": "2026-12-28",
+    "publication_date": "2026-12-28",
+    "rating": 3.0,
+    "liked": null,
+    "rewatch": true,
+    "review_text": null,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/4/6/0/5/7/1346057-her-private-hell-2026-0-600-0-900-crop.jpg?v=83981a64b3"
+  },
+  {
+    "id": "guid:letterboxd-watch-1660798062",
+    "guid": "letterboxd-watch-1660798062",
+    "username": "SeanFennessey",
+    "critic_tier": "secondary",
+    "creator_display_name": "Sean Fennessey",
+    "film_title": "Lightning Over Water",
+    "film_year": 1980,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/seanfennessey/film/lightning-over-water/",
+    "watched_date": "2026-12-27",
+    "publication_date": "2026-12-28",
+    "rating": null,
+    "liked": null,
+    "rewatch": false,
+    "review_text": null,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/2/2/9/1/0/22910-lightning-over-water-0-600-0-900-crop.jpg?v=2c66a92456"
+  },
+  {
+    "id": "guid:letterboxd-watch-1660612750",
+    "guid": "letterboxd-watch-1660612750",
+    "username": "riotglasses",
+    "critic_tier": "secondary",
+    "creator_display_name": "jourdain searles",
+    "film_title": "Green Room",
+    "film_year": 2015,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/riotglasses/film/green-room/1/",
+    "watched_date": "2026-12-27",
+    "publication_date": "2026-12-28",
+    "rating": 4.0,
+    "liked": null,
+    "rewatch": true,
+    "review_text": null,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/2/4/1/0/5/2/241052-green-room-0-600-0-900-crop.jpg?v=d54271a379"
+  },
+  {
     "id": "guid:letterboxd-watch-1660360671",
     "guid": "letterboxd-watch-1660360671",
     "username": "riotglasses",
@@ -11,7 +65,7 @@
     "letterboxd_entry_url": "https://letterboxd.com/riotglasses/film/return-to-silent-hill/",
     "watched_date": "2026-12-27",
     "publication_date": "2026-12-28",
-    "rating": null,
+    "rating": 3.0,
     "liked": null,
     "rewatch": false,
     "review_text": null,
@@ -54,6 +108,24 @@
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/1/1/0/8/1/0/1110810-i-love-boosters-0-600-0-900-crop.jpg?v=a760551168"
   },
   {
+    "id": "guid:letterboxd-review-1660538782",
+    "guid": "letterboxd-review-1660538782",
+    "username": "brofromanother",
+    "critic_tier": "primary",
+    "creator_display_name": "Adam Nayman",
+    "film_title": "In the Line of Fire",
+    "film_year": 1993,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/brofromanother/film/in-the-line-of-fire/",
+    "watched_date": "2026-12-27",
+    "publication_date": "2026-12-28",
+    "rating": null,
+    "liked": null,
+    "rewatch": true,
+    "review_text": "In the Line of Fire was edited by Anne V. Coates, who got the gig because she told the director, Wolfgang Petersen, that she was as interested in the rhythmic possibilities of the phone conversations as the action scenes; the great pleasure of the movie is in watching Frank listening to Mitch, first skeptical, and then apoplectic, whereas we only rarely get the reverse. The craft is excellent; it helps that the dialogue, by Jeff Maguire, is chewy enough for Malkovich to really get to masticating. His line readings are hilariously good. They should have just given him an Oscar for this one and gotten it over with.",
+    "poster_url": "https://a.ltrbxd.com/resized/sm/upload/rs/8h/08/lv/vXgWOXa7m3cEhOhYjR5q2UZCBBp-0-600-0-900-crop.jpg?v=52d9e8415f"
+  },
+  {
     "id": "guid:letterboxd-review-1660493602",
     "guid": "letterboxd-review-1660493602",
     "username": "bdgrabinski",
@@ -68,7 +140,7 @@
     "rating": 5.0,
     "liked": null,
     "rewatch": false,
-    "review_text": "I\u2019ve never ever been more an Eggers guy.",
+    "review_text": "Seeing a print of this movie with a sold out crowd of normies on a holiday weekend is what life is all about.",
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/0/1/6/2/2/1301622-werwulf-0-600-0-900-crop.jpg?v=4e6ed23ff0"
   },
   {
@@ -86,7 +158,7 @@
     "rating": 4.0,
     "liked": null,
     "rewatch": true,
-    "review_text": "I feel like Ripley using loaded language like that against a fellow single mother trying her best was a little unnecessary.",
+    "review_text": "I feel like Ripley using loaded language like that against a fellow single mother trying her best was a little unnecessary.\nSimilarly to\nT2\n, a near-perfect piece of technical analog machinery that just doesn\u2019t have the same weight or power that the original has for me personally. I simply like my\nTerminator\nand\nAlien\nslower, moodier, more horror-infused, less kids involved, etc. It\u2019s honestly a little funny that structurally it\u2019s the same movie as the original but instead of a dangerous slasher atmosphere it\u2019s a\nStarship Troopers\n(more book than movie) \u201cbug hunt\u201d actioner. I do think the premise here from Walter Hill about putting Vietnam grunts in space is kinda sick, and I do think Cameron (hot off writing\nRambo First Blood Pt. II\n) was the right hardware tech fetishist to bring that idea to life. When he\u2019s milking the tension out of the yelling/glistening muscle military squad slowly walking through the slimy, corpse-riddled colony turned nesting lair with their rifles and flamethrowers ready to cook, I genuinely wonder if anyone has made a sci-fi action movie this good before or after. And then by the time that scene ends, and a dozen or so Xenomorphs are just being easily headshotted and exploded left and right, I\u2019m already a little exhausted by the fact that what was once bone-chillingly scary and existential is now just bigger, louder, dumber\u2026 even if that meatheadedness is enjoyable (shoutout all of Paxton\u2019s \u201c____, man!\u201d line deliveries) and undeniably beautifully crafted. Weaver also still excellent, and manages to sell the tough mom angle better than the script does. RIP Lance Henrikson, whose casually menacing vibe/features are so well deployed as a red herring (based on Ripley\u2019s past experience with androids) only to reveal he is actually a loyal, selfless sweetie through and through right before being comically, graphically torn in half on-screen. Got a bit of a sad laugh out of me.\n[\n70mm\n]\nFull discussion on ep 117 of my podcast SLEAZOIDS\n.",
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/5/1/4/4/5/51445-aliens-0-600-0-900-crop.jpg?v=6c62918bdd"
   },
   {
@@ -124,6 +196,24 @@
     "rewatch": false,
     "review_text": "Had to explain a bit too much about this one to the kids.",
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/3/8/3/1/43831-the-monster-squad-0-600-0-900-crop.jpg?v=7f7ea7748e"
+  },
+  {
+    "id": "guid:letterboxd-review-1660586118",
+    "guid": "letterboxd-review-1660586118",
+    "username": "gemko",
+    "critic_tier": "secondary",
+    "creator_display_name": "Mike D'Angelo",
+    "film_title": "Little Women",
+    "film_year": 1994,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/gemko/film/little-women-1994/1/",
+    "watched_date": "2026-12-24",
+    "publication_date": "2026-12-28",
+    "rating": 3.0,
+    "liked": null,
+    "rewatch": true,
+    "review_text": "56/100\nSecond viewing, last seen during its original theatrical release. (I've now seen this version twice and Gerwig's twice, and all four viewings took place from December 22\u201329. Watched the 1933 adaptation starring Katharine Hepburn in July, though.)\n(Rest of the review, along with everything else I write, available via ultra-cheap\nsubscription\n. Seriously, it\u2019s as little as $1 a month and for now that pays my rent.)",
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/7/0/1/4/47014-little-women-0-600-0-900-crop.jpg?v=ca29177bf5"
   },
   {
     "id": "guid:letterboxd-watch-1659658056",
@@ -281,7 +371,7 @@
     "letterboxd_entry_url": "https://letterboxd.com/riotglasses/film/faces-of-death-2026/1/",
     "watched_date": "2026-12-26",
     "publication_date": "2026-12-27",
-    "rating": null,
+    "rating": 4.0,
     "liked": null,
     "rewatch": true,
     "review_text": null,
@@ -1220,7 +1310,7 @@
     "rating": 4.0,
     "liked": null,
     "rewatch": false,
-    "review_text": "\u201cTo Love is to Suffre,\u201d or\nHard to be a Dog\n. As someone who has at times been suspicious of Robert Eggers\u2019 obsessively historically researched Ye Olde myths brand of folk-horror as gorgeous aesthetic fetish objects first (with impeccably handcrafted production/costume design and monochromatic, silent-era inspired film photography), whatever else second\u2026 the early, word-of-mouth \u201cextreme cinema\u201d allegations surrounding this one piqued my curiosity and rose it to appointment Christmas Eve viewing. And honestly? I think it might be the most impressed I\u2019ve been with him.\nEggers\u2019 fealty to old-fashioned horror stories means his take on\nThe Wolf Man\nis more tragic character transformation melodrama at heart than supernatural creature feature, but unlike the classiness you might find in a 1940s Lon Chaney Jr. Universal production (or from a film where actors spew Middle English at one another like it\u2019s Shakespeare), Egger\u2019s equal fealty to medieval history environments and a rigorous formal control/tonal darkness/unflinching approach to such grim subject matter (\u00e0 la idk\nCome and See\n, or\nThe Devil\n) means this is about as depraved and filthy feeling a take on this material that\u2019s ever been attempted, if not exactly the graphic \u201ctorture/misery porn\u201d some are declaring. The highly touted commitment to the grimy immersion of dragging us through all the ground-level mud and blood (with some assists by vomit, piss and shit!) is certainly accurate, but even more shocking than any of the unpleasant, uncomfortable defiling done to its deformed, disabled peasants is the legitimate dread and despair with which it is deliberately doled out. There will be some I think disappointed that this doesn\u2019t really operate all that much like a \u201cfun\u201d or satisfying monster movie, with the transformations and creature FX setpieces often obscured by distance, framing or shadows, and (for narrative reasons) formally constructed like these short moody bursts of subjective, disorienting blackout nightmares that we are shown the brutal aftermaths of the next morning. Personally I was really taken with how this sidesteps some of the usual lore and structure and tension for this feeling of a doomed infection that\u2019s already taken hold.\nAaron Taylor-Johnson\u2019s \u201cMan\u201d is butt ass naked, feral and mute right from the opening frame, having already angrily chosen to make a Faustian bargain to inflict vengeful violence on a perverted, corrupt world of man and damned himself to a tortured, loveless existence. The rabid, contorted, anguished performance ATJ gives in order to convey this all physically is the finest work he\u2019s ever done as an actor. Eggers (and co-writer Sjon) proceed to send him on a number of detours meant to distract from the fate he's already sealed for himself: his attempt to have a normal primitive daily peasant life with Lily Rose-Depp\u2019s cleft-lipped \u201cWoman\u201d and their children, his memories of the religious/sexual childhood trauma + occultism/satanism that made him the way he is, his ironic recruitment into (an apparently documented) king-commanded campaign to systematically eliminate the wolves terrorizing all of England\u2019s sheep population led by Willem Dafoe\u2019s \u201cOld Hunter\u201d. Each collapsing into the other in this hypnotically drab, slow-burn feel-bad fashion that feels like the predestined parade of vile sights, sounds and smells will never end. And yet despite all the sexual violence, rotten corpses, various body fluids/dismemberments, none of it comes across as suffering for the sake of it, but from a place of sincerely felt agony. An attempt to go into the dark, hellish woods and make sense of how we have born witness to and inflicted these horrors on each other throughout history, and then dressed them in myths about ancient, supernatural evils as both a heightened storytelling method and a form of coping mechanism.\nAll of this ultimately leading to what has to be the most ruthlessly bleak and appalling endings a movie that cost this much money and played on this many screens has ever had. One that shares an ambiguously supernatural perspective on this legend as seen in Lucas Cranach\u2019s \u201c\nThe Werewolf or the Cannibal\n\u201d and refuses to allow its monster fable to be a clean out for the self-loathing horrors of man.\nNayman\n\u2019s comparison to\nKill List\nis a spot on for literal reasons, but also in the sense that I haven\u2019t seen a movie in some time that replicates its specific vibe of feeling a little too graphic and sadistic for an arthouse crowd, a little too patient and pretentious for a genre crowd, yet in this perfect middle ground of miserable and symbolic that I personally find very upsetting and affecting.",
+    "review_text": "\u201cTo Love is to Suffre,\u201d or\nHard to be a Dog\n. As someone who has at times been suspicious of Robert Eggers\u2019 obsessively historically researched Ye Olde myths brand of folk-horror as gorgeous aesthetic fetish objects first (with impeccably handcrafted production/costume design and monochromatic, silent-era inspired film photography), whatever else second\u2026 the early, word-of-mouth \u201cextreme cinema\u201d allegations surrounding this one piqued my curiosity and rose it to appointment Christmas Eve viewing. And honestly? I think it might be the most impressed I\u2019ve been with him.\nEggers\u2019 fealty to old-fashioned horror stories means his take on\nThe Wolf Man\nis more tragic character transformation melodrama at heart than supernatural creature feature, but unlike the classiness you might find in a 1940s Lon Chaney Jr. Universal production (or from a film where actors spew Middle English at one another like it\u2019s Shakespeare), Egger\u2019s equal fealty to medieval history environments and a rigorous formal control/tonal darkness/unflinching approach to such grim subject matter (\u00e0 la idk\nCome and See\n, or\nThe Devil\n) means this is about as depraved and filthy feeling a take on this material that\u2019s ever been attempted, if not exactly the graphic \u201ctorture/misery porn\u201d some are declaring. The highly touted commitment to the grimy immersion of dragging us through all the ground-level mud and blood (with some assists by vomit, snot, piss and shit!) is certainly accurate, but even more shocking than any of the unpleasant, uncomfortable defiling done to its deformed, disabled peasants is the legitimate dread and despair with which it is deliberately doled out. There will be some I think disappointed that this doesn\u2019t really operate all that much like a \u201cfun\u201d or satisfying monster movie, with the transformations and creature FX setpieces often obscured by distance, framing or shadows, and (for narrative reasons) formally constructed like these short moody bursts of subjective, disorienting blackout nightmares that we are shown the brutal aftermaths of the next morning. Personally I was really taken with how this sidesteps some of the usual lore and structure and tension for this feeling of a doomed infection that\u2019s already taken hold.\nAaron Taylor-Johnson\u2019s \u201cMan\u201d is butt ass naked, feral and mute right from the opening frame, having already angrily chosen to make a Faustian bargain to inflict vengeful violence on a perverted, corrupt world of man and damned himself to a tortured, loveless existence. The rabid, contorted, anguished performance ATJ gives in order to convey this all physically is the finest work he\u2019s ever done as an actor. Eggers (and co-writer Sjon) proceed to send him on a number of detours meant to distract from the fate he's already sealed for himself: his attempt to have a normal primitive daily peasant life with Lily Rose-Depp\u2019s cleft-lipped \u201cWoman\u201d and their children, his memories of the religious/sexual childhood trauma + occultism/satanism that made him the way he is, his ironic recruitment into (an apparently documented) king-commanded campaign to systematically eliminate the wolves terrorizing all of England\u2019s sheep population led by Willem Dafoe\u2019s \u201cOld Hunter\u201d. Each collapsing into the other in this hypnotically drab, slow-burn feel-bad fashion that feels like the predestined parade of vile sights, sounds and smells will never end. And yet despite all the sexual violence, rotten corpses, various body fluids/dismemberments, none of it comes across as suffering for the sake of it, but from a place of sincerely felt agony. An attempt to go into the dark, hellish woods and make sense of how we have born witness to and inflicted these horrors on each other throughout history, and then dressed them in myths about ancient, supernatural evils as both a heightened storytelling method and a form of coping mechanism.\nAll of this ultimately leading to what has to be the most ruthlessly bleak and appalling endings a movie that cost this much money and played on this many screens has ever had. One that shares an ambiguously supernatural perspective on this legend as seen in Lucas Cranach\u2019s \u201c\nThe Werewolf or the Cannibal\n\u201d and refuses to allow its monster fable to be a clean out for the self-loathing horrors of man.\nNayman\n\u2019s comparison to\nKill List\nis a spot on for literal reasons, but also in the sense that I haven\u2019t seen a movie in some time that replicates its specific vibe of feeling a little too graphic and sadistic for an arthouse crowd, a little too patient and pretentious for a genre crowd, yet in this perfect middle ground of miserable and symbolic that I personally find very upsetting and affecting.",
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/0/1/6/2/2/1301622-werwulf-0-600-0-900-crop.jpg?v=4e6ed23ff0"
   },
   {
@@ -56912,7 +57002,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "(70mm, 35mm, 16mm)\nInterstellar\nInherent Vice\nHeat\nThe Hateful Eight\nJaws\n2001: A Space Odyssey\nPlanet Terror\nDeath Proof\nTwin Peaks: Fire Walk with Me\nThe Silence of the Lambs\n...plus 322 more.\nView the full list on Letterboxd\n.",
+    "review_text": "(70mm, 35mm, 16mm)\nInterstellar\nInherent Vice\nHeat\nThe Hateful Eight\nJaws\n2001: A Space Odyssey\nPlanet Terror\nDeath Proof\nTwin Peaks: Fire Walk with Me\nThe Silence of the Lambs\n...plus 323 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {
@@ -57956,7 +58046,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "current and past obsessions/deviations, most of which have no other (or sensible) place\n1941\n3:15 the Moment of Truth\nThe 69th Sense\n8 Heads in a Duffel Bag\nAdrenalin: Fear the Rush\nAlice in Wonderland: An X-Rated Musical Fantasy\nAlien Autopsy: (Fact or Fiction?)\nThe Alien Factor\nAliens: Ride at the Speed of Fright\nAlphabet City\n...plus 598 more.\nView the full list on Letterboxd\n.",
+    "review_text": "current and past obsessions/deviations, most of which have no other (or sensible) place\n1941\n3:15 the Moment of Truth\nThe 69th Sense\n8 Heads in a Duffel Bag\nAdrenalin: Fear the Rush\nAlice in Wonderland: An X-Rated Musical Fantasy\nAlien Autopsy: (Fact or Fiction?)\nThe Alien Factor\nAliens: Ride at the Speed of Fright\nAlphabet City\n...plus 599 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {
@@ -58190,7 +58280,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "For randomization purposes. (Though I guess it might also be useful to my Patreon requesters.)\n10\n101 Reykjavik\nThe 13th Warrior\n18 Again!\n1900\n1969\n200 Cigarettes\n20,000 Leagues Under the Sea\n2010: The Year We Make Contact\nThe 24 Hour Woman\n...plus 2403 more.\nView the full list on Letterboxd\n.",
+    "review_text": "For randomization purposes. (Though I guess it might also be useful to my Patreon requesters.)\n10\n101 Reykjavik\nThe 13th Warrior\n18 Again!\n1900\n1969\n200 Cigarettes\n20,000 Leagues Under the Sea\n2010: The Year We Make Contact\nThe 24 Hour Woman\n...plus 2402 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {

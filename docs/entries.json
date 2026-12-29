@@ -1,5 +1,95 @@
 [
   {
+    "id": "guid:letterboxd-review-1662763486",
+    "guid": "letterboxd-review-1662763486",
+    "username": "jlalibs",
+    "critic_tier": "primary",
+    "creator_display_name": "Justin LaLiberty",
+    "film_title": "Werwulf",
+    "film_year": 2026,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/jlalibs/film/werwulf/",
+    "watched_date": "2026-12-28",
+    "publication_date": "2026-12-29",
+    "rating": 4.0,
+    "liked": null,
+    "rewatch": false,
+    "review_text": "the oft-cited comparison here is\nHard to be a God\nand it\u2019s easy to see why aesthetically, but the film I kept going to while watching was\nThe Virgin Spring\n, a family and community devastated by the sadism of man in the Middle Ages and the religious, spiritual and political implications that arise \u2014 I\u2019m not sure that I would consider Eggers a nuanced filmmaker, much of the runtime here is devoted to histrionics and bombast, but for a film that revels in the worst we have to offer, he often opts to show us little (that said, for as bleak as this is, the bleakest thing about the whole enterprise is watching such a carefully composed frame go unmasked at multiplexes, for shame)",
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/0/1/6/2/2/1301622-werwulf-0-600-0-900-crop.jpg?v=4e6ed23ff0"
+  },
+  {
+    "id": "guid:letterboxd-review-1662813029",
+    "guid": "letterboxd-review-1662813029",
+    "username": "gemko",
+    "critic_tier": "secondary",
+    "creator_display_name": "Mike D'Angelo",
+    "film_title": "Chime",
+    "film_year": 2024,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/gemko/film/chime/1/",
+    "watched_date": "2026-12-27",
+    "publication_date": "2026-12-29",
+    "rating": 4.5,
+    "liked": null,
+    "rewatch": true,
+    "review_text": "Not\nCure\nbut\nDis-Ease.",
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/1/0/3/5/6/3/1103563-chime-0-600-0-900-crop.jpg?v=1d10e9fa56"
+  },
+  {
+    "id": "guid:letterboxd-review-1662808880",
+    "guid": "letterboxd-review-1662808880",
+    "username": "gemko",
+    "critic_tier": "secondary",
+    "creator_display_name": "Mike D'Angelo",
+    "film_title": "Werwulf",
+    "film_year": 2026,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/gemko/film/werwulf/",
+    "watched_date": "2026-12-25",
+    "publication_date": "2026-12-29",
+    "rating": 2.5,
+    "liked": null,
+    "rewatch": false,
+    "review_text": "49/100\nWouldst thou like to live distressingly?\n(Rest of the review, along with everything else I write, available via ultra-cheap\nsubscription\n. Seriously, it\u2019s as little as $1 a month and for now that pays my rent.)",
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/0/1/6/2/2/1301622-werwulf-0-600-0-900-crop.jpg?v=4e6ed23ff0"
+  },
+  {
+    "id": "guid:letterboxd-watch-1662582523",
+    "guid": "letterboxd-watch-1662582523",
+    "username": "thejoshl",
+    "critic_tier": "primary",
+    "creator_display_name": "Josh Lewis",
+    "film_title": "First Man",
+    "film_year": 2018,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/thejoshl/film/first-man/3/",
+    "watched_date": "2026-12-28",
+    "publication_date": "2026-12-28",
+    "rating": 4.0,
+    "liked": null,
+    "rewatch": true,
+    "review_text": null,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/3/0/5/8/1/1/305811-first-man-0-600-0-900-crop.jpg?v=4b9c3337c8"
+  },
+  {
+    "id": "guid:letterboxd-watch-1662116309",
+    "guid": "letterboxd-watch-1662116309",
+    "username": "thejoshl",
+    "critic_tier": "primary",
+    "creator_display_name": "Josh Lewis",
+    "film_title": "Arrival",
+    "film_year": 2016,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/thejoshl/film/arrival-2016/4/",
+    "watched_date": "2026-12-28",
+    "publication_date": "2026-12-28",
+    "rating": 4.0,
+    "liked": null,
+    "rewatch": true,
+    "review_text": null,
+    "poster_url": "https://a.ltrbxd.com/resized/sm/upload/3u/dy/qd/qd/4Iu5f2nv7huqvuYkmZvSPOtbFjs-0-600-0-900-crop.jpg?v=0fc28fdf2c"
+  },
+  {
     "id": "guid:letterboxd-watch-1660895085",
     "guid": "letterboxd-watch-1660895085",
     "username": "riotglasses",
@@ -16,6 +106,78 @@
     "rewatch": true,
     "review_text": null,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/4/6/0/5/7/1346057-her-private-hell-2026-0-600-0-900-crop.jpg?v=83981a64b3"
+  },
+  {
+    "id": "guid:letterboxd-review-1662099290",
+    "guid": "letterboxd-review-1662099290",
+    "username": "jlalibs",
+    "critic_tier": "primary",
+    "creator_display_name": "Justin LaLiberty",
+    "film_title": "Pedicab Driver",
+    "film_year": 1989,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/jlalibs/film/pedicab-driver/",
+    "watched_date": "2026-12-28",
+    "publication_date": "2026-12-28",
+    "rating": 4.5,
+    "liked": null,
+    "rewatch": false,
+    "review_text": "there are a handful of stunts in this that I can\u2019t believe are real (including just about everything with the titular pedicab) but the real marvel is how deftly Sammo works with multiple genres, often in the same scene, with near equal parts drama, comedy, action and even romance \u2014 it\u2019s a kitchen sink movie, to be sure, but it\u2019s also shockingly intimate in a way that these films rarely are",
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/3/3/2/0/6/33206-pedicab-driver-0-600-0-900-crop.jpg?v=f414402364"
+  },
+  {
+    "id": "guid:letterboxd-review-1662052792",
+    "guid": "letterboxd-review-1662052792",
+    "username": "bdgrabinski",
+    "critic_tier": "primary",
+    "creator_display_name": "BenDavid Grabinski",
+    "film_title": "Blood Work",
+    "film_year": 2002,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/bdgrabinski/film/blood-work/",
+    "watched_date": "2026-12-28",
+    "publication_date": "2026-12-28",
+    "rating": null,
+    "liked": null,
+    "rewatch": false,
+    "review_text": "If there\u2019s a more galaxy brain serial killer motivation in movie history I haven\u2019t seen it. Donald Kaufman shit. A blast. Beautiful anamorphic cinematography.",
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/7/0/2/7/47027-blood-work-0-600-0-900-crop.jpg?v=f63153d1c4"
+  },
+  {
+    "id": "guid:letterboxd-review-1661742025",
+    "guid": "letterboxd-review-1661742025",
+    "username": "jlalibs",
+    "critic_tier": "primary",
+    "creator_display_name": "Justin LaLiberty",
+    "film_title": "Eyes of the Spider",
+    "film_year": 1998,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/jlalibs/film/eyes-of-the-spider/",
+    "watched_date": "2026-12-28",
+    "publication_date": "2026-12-28",
+    "rating": 4.0,
+    "liked": null,
+    "rewatch": false,
+    "review_text": "walks a fine line between nihilism and optimism, finding Kiyoshi Kurosawa reckoning with the violence wrought by humans while also finding a potent glimmer of hope amidst the brutality \u2014 works as much as an obvious companion to Serpent's Path as it does on its own as a similarly patient, interminably bleak, 80 minute sojourn to the crime-laden backrooms late 90s Japan",
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/7/8/5/785-eyes-of-the-spider-0-600-0-900-crop.jpg?v=1b57ce1fc8"
+  },
+  {
+    "id": "guid:letterboxd-review-1661691045",
+    "guid": "letterboxd-review-1661691045",
+    "username": "bdgrabinski",
+    "critic_tier": "primary",
+    "creator_display_name": "BenDavid Grabinski",
+    "film_title": "True Crime",
+    "film_year": 1999,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/bdgrabinski/film/true-crime-1999/",
+    "watched_date": "2026-12-28",
+    "publication_date": "2026-12-28",
+    "rating": 5.0,
+    "liked": null,
+    "rewatch": false,
+    "review_text": "\u201cSanta Claus rides alone.\u201d\nThis movie is incredible. It's got everything. Theoden doing an American accent. Erik King from DEXTER playing a character named \"Pussy Man.\" James Woods wishing he was a cuck (??). A screenplay by Larry Gross (STREETS OF FIRE) and Paul Brickman (RISKY BUSINESS). A perfect Clint Eastwood performance. An incredibly tense finale.\nWe need more thrillers based on trashy paperback novels. It would fix most of the problems in society right now. Going through all the major Eastwood movies I've missed has been a very rewarding experience so far.\nEDITED TO ADD: Just discovered the NY Times Best selling author of the novel this is based on plays himself in LADY BALLERS\u2026 the Matt Walsh movie. He also has a podcast on Daily Wire. I still stand by my rave. But holy shit.",
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/6/3/1/0/46310-true-crime-0-600-0-900-crop.jpg?v=836c779c90"
   },
   {
     "id": "guid:letterboxd-watch-1660798062",
@@ -55796,7 +55958,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "His Motorbike, Her Island\nLooking for an Angel\nThe Erotomaniac Daimyo\nMacho Dancer\nTop Stripper\nFolies Meurtri\u00e8res\nUnderworld Beauty\nA Tale of Sorrow and Sadness\nSympathy for the Underdog\nBohachi Bushido: Code of the Forgotten Eight\n...plus 113 more.\nView the full list on Letterboxd\n.",
+    "review_text": "His Motorbike, Her Island\nLooking for an Angel\nThe Erotomaniac Daimyo\nMacho Dancer\nTop Stripper\nFolies Meurtri\u00e8res\nUnderworld Beauty\nA Tale of Sorrow and Sadness\nSympathy for the Underdog\nBohachi Bushido: Code of the Forgotten Eight\n...plus 114 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {
@@ -55814,7 +55976,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "In chronological order by screening date\nWe Bury the Dead\nPrimate\nThe Plague\nFather Mother Sister Brother\nMacho Dancer\nMoonglow\n28 Years Later: The Bone Temple\nThe Garden of the Finzi-Continis\nDead Man's Wire\nBlue Velvet\n...plus 243 more.\nView the full list on Letterboxd\n.",
+    "review_text": "In chronological order by screening date\nWe Bury the Dead\nPrimate\nThe Plague\nFather Mother Sister Brother\nMacho Dancer\nMoonglow\n28 Years Later: The Bone Temple\nThe Garden of the Finzi-Continis\nDead Man's Wire\nBlue Velvet\n...plus 244 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {
@@ -55940,7 +56102,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "All of a Sudden\nPossible Love\nNAZA\nBlue Heron\nOnce Upon a Time in Harlem\nThe History of Concrete\nHope\nEverytime\nNirvanna the Band the Show the Movie\nChronovisor\n...plus 255 more.\nView the full list on Letterboxd\n.",
+    "review_text": "All of a Sudden\nPossible Love\nNAZA\nBlue Heron\nOnce Upon a Time in Harlem\nThe History of Concrete\nHope\nEverytime\nNirvanna the Band the Show the Movie\nChronovisor\n...plus 256 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {
@@ -58946,7 +59108,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "historically significant, boundary breaking, visually arresting, erotic and not necessarily integral to the plot (because that doesn't matter)\nincludes, but does not rely on, adult films -- most of which are included for watershed cultural significance with some for pure artistry and entertainment value\n1896 - Present, ordered chronologically\nThe Kiss\nBirth of the Pearl\nTraffic in Souls\nA Free Ride\nForbidden Daughters\nNight Nurse\nEcstasy\nTarzan and His Mate\nL'Atalante\nDracula's Daughter\n...plus 581 more.\nView the full list on Letterboxd\n.",
+    "review_text": "historically significant, boundary breaking, visually arresting, erotic and not necessarily integral to the plot (because that doesn't matter)\nincludes, but does not rely on, adult films -- most of which are included for watershed cultural significance with some for pure artistry and entertainment value\n1896 - Present, ordered chronologically\nThe Kiss\nBirth of the Pearl\nTraffic in Souls\nA Free Ride\nForbidden Daughters\nNight Nurse\nEcstasy\nTarzan and His Mate\nL'Atalante\nDracula's Daughter\n...plus 582 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {
@@ -62042,7 +62204,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "chronological order\nonly including films i've watched/re-watched since joining letterboxd in 2012\nThe Cabinet of Dr. Caligari\nH\u00e4xan\nThe Passion of Joan of Arc\nScarface\nVampyr\nThe Old Dark House\nTrouble in Paradise\nThe Invisible Man\nMake Way for Tomorrow\nBringing Up Baby\n...plus 1831 more.\nView the full list on Letterboxd\n.",
+    "review_text": "chronological order\nonly including films i've watched/re-watched since joining letterboxd in 2012\nThe Cabinet of Dr. Caligari\nH\u00e4xan\nThe Passion of Joan of Arc\nScarface\nVampyr\nThe Old Dark House\nTrouble in Paradise\nThe Invisible Man\nMake Way for Tomorrow\nBringing Up Baby\n...plus 1832 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {
@@ -62348,7 +62510,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "10 Cloverfield Lane\n10 Things I Hate About You\n101 Dalmatians\n12 O'Clock Boys\n12 Years a Slave\n127 Hours\n1408\nThe 15:17 to Paris\n1917\n1982\n...plus 2792 more.\nView the full list on Letterboxd\n.",
+    "review_text": "10 Cloverfield Lane\n10 Things I Hate About You\n101 Dalmatians\n12 O'Clock Boys\n12 Years a Slave\n127 Hours\n1408\nThe 15:17 to Paris\n1917\n1982\n...plus 2793 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {
@@ -63320,7 +63482,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "In chronological order\nThe Raw Ones\nMy Hustler\nPersona\nDead Youth\nI Am Curious (Yellow)\nTiticut Follies\nWho's That Knocking at My Door\nTheorem\nOne Swedish Summer\nFlesh\n...plus 1129 more.\nView the full list on Letterboxd\n.",
+    "review_text": "In chronological order\nThe Raw Ones\nMy Hustler\nPersona\nDead Youth\nI Am Curious (Yellow)\nTiticut Follies\nWho's That Knocking at My Door\nTheorem\nOne Swedish Summer\nFlesh\n...plus 1130 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {
@@ -64256,7 +64418,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "John Carter\nSun Don't Shine\nSavages\nGebo and the Shadow\nAsylum of Darkness\nThe Grandmaster\nDon Jon\nKill Your Darlings\nThe Spectacular Now\nAdoration\n...plus 830 more.\nView the full list on Letterboxd\n.",
+    "review_text": "John Carter\nSun Don't Shine\nSavages\nGebo and the Shadow\nAsylum of Darkness\nThe Grandmaster\nDon Jon\nKill Your Darlings\nThe Spectacular Now\nAdoration\n...plus 831 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {
@@ -64490,7 +64652,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "10 to Midnight\n101 Reykjavik\n15 Minutes\n1941\n28 Years Later\n28 Years Later: The Bone Temple\n3 from Hell\n300\n3000 Miles to Graceland\n31\n...plus 2134 more.\nView the full list on Letterboxd\n.",
+    "review_text": "10 to Midnight\n101 Reykjavik\n15 Minutes\n1941\n28 Years Later\n28 Years Later: The Bone Temple\n3 from Hell\n300\n3000 Miles to Graceland\n31\n...plus 2136 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {

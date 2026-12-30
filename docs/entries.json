@@ -1,5 +1,41 @@
 [
   {
+    "id": "guid:letterboxd-watch-1666844459",
+    "guid": "letterboxd-watch-1666844459",
+    "username": "davidlsims",
+    "critic_tier": "secondary",
+    "creator_display_name": "David Sims",
+    "film_title": "The Purple Rose of Cairo",
+    "film_year": 1985,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/davidlsims/film/the-purple-rose-of-cairo/",
+    "watched_date": "2026-12-30",
+    "publication_date": "2026-12-30",
+    "rating": 4.5,
+    "liked": null,
+    "rewatch": false,
+    "review_text": null,
+    "poster_url": "https://a.ltrbxd.com/resized/sm/upload/l6/r5/qn/bu/qNlpblOaOKWWWVqpXoBvtc9rcW4-0-600-0-900-crop.jpg?v=54b4c146ce"
+  },
+  {
+    "id": "guid:letterboxd-watch-1666665052",
+    "guid": "letterboxd-watch-1666665052",
+    "username": "davidlsims",
+    "critic_tier": "secondary",
+    "creator_display_name": "David Sims",
+    "film_title": "A Midsummer Night's Sex Comedy",
+    "film_year": 1982,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/davidlsims/film/a-midsummer-nights-sex-comedy/",
+    "watched_date": "2026-12-30",
+    "publication_date": "2026-12-30",
+    "rating": 2.0,
+    "liked": null,
+    "rewatch": false,
+    "review_text": null,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/7/8/1/9/47819-a-midsummer-night-s-sex-comedy-0-600-0-900-crop.jpg?v=1c0507947b"
+  },
+  {
     "id": "guid:letterboxd-watch-1666057339",
     "guid": "letterboxd-watch-1666057339",
     "username": "BrianDuffield",
@@ -88,6 +124,24 @@
     "rewatch": false,
     "review_text": null,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/2/5/3/8/8/25388-to-joy-0-600-0-900-crop.jpg?v=df9d05416d"
+  },
+  {
+    "id": "guid:letterboxd-review-1666739475",
+    "guid": "letterboxd-review-1666739475",
+    "username": "silentdawn",
+    "critic_tier": "secondary",
+    "creator_display_name": "SilentDawn",
+    "film_title": "Pickup on South Street",
+    "film_year": 1953,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/silentdawn/film/pickup-on-south-street/",
+    "watched_date": "2026-12-29",
+    "publication_date": "2026-12-30",
+    "rating": 4.0,
+    "liked": null,
+    "rewatch": true,
+    "review_text": "80\nThe framework of Noir as a render of societal decay and institutional malaise, with cold war paranoia on the fringes. Going on living just so you can die. Moe's final scene is brutalizing, heartbreaking, all with the understanding that a graveyard plot means nothing to a corpse.",
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/3/5/6/6/1/35661-pickup-on-south-street-0-600-0-900-crop.jpg?v=341247f235"
   },
   {
     "id": "guid:letterboxd-review-1665840709",
@@ -897,7 +951,7 @@
     "liked": null,
     "rewatch": false,
     "review_text": null,
-    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/6/3/5/7/1/2/1635712-hook-never-never-ending-0-600-0-900-crop.jpg?v=026ae05d5e"
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/6/3/5/7/1/2/1635712-hook-never-never-ending-0-600-0-900-crop.jpg?v=8e84160cce"
   },
   {
     "id": "guid:letterboxd-watch-1657865323",
@@ -1850,7 +1904,7 @@
     "rating": 4.0,
     "liked": null,
     "rewatch": false,
-    "review_text": "\u201cTo Love is to Suffre,\u201d or\nHard to be a Dog\n. As someone who has at times been suspicious of Robert Eggers\u2019 obsessively historically researched Ye Olde myths brand of folk-horror as gorgeous aesthetic fetish objects first (with impeccably handcrafted production/costume design and monochromatic, silent-era inspired film photography), whatever else second\u2026 the early, word-of-mouth \u201cextreme cinema\u201d allegations surrounding this one piqued my curiosity and rose it to appointment Christmas Eve viewing. And honestly? I think it might be the most impressed I\u2019ve been with him.\nEggers\u2019 fealty to old-fashioned horror stories means his take on\nThe Wolf Man\nis more tragic character transformation melodrama at heart than supernatural creature feature, but unlike the classiness you might find in a 1940s Lon Chaney Jr. Universal production (or from a film where actors spew Middle English at one another like it\u2019s Shakespeare), Egger\u2019s equal fealty to medieval history environments and a rigorous formal control/tonal darkness/unflinching approach to such grim subject matter (\u00e0 la idk\nCome and See\n, or\nThe Devil\n) means this is about as depraved and filthy feeling a take on this material that\u2019s ever been attempted, if not exactly the graphic \u201ctorture/misery porn\u201d some are declaring. The highly touted commitment to the grimy immersion of dragging us through all the ground-level mud and blood (with some assists by vomit, snot, piss and shit!) is certainly accurate, but even more shocking than any of the unpleasant, uncomfortable defiling done to its deformed, disabled peasants is the legitimate dread and despair with which it is deliberately doled out. There will be some I think disappointed that this doesn\u2019t really operate all that much like a \u201cfun\u201d or satisfying monster movie, with the transformations and creature FX setpieces often obscured by distance, framing or shadows, and (for narrative reasons) formally constructed like these short moody bursts of subjective, disorienting blackout nightmares that we are shown the brutal aftermaths of the next morning. Personally I was really taken with how this sidesteps some of the usual lore and structure and tension for this feeling of a doomed infection that\u2019s already taken hold.\nAaron Taylor-Johnson\u2019s \u201cMan\u201d is butt ass naked, feral and mute right from the opening frame, having already angrily chosen to make a Faustian bargain to inflict vengeful violence on a perverted, corrupt world of man and damned himself to a tortured, loveless existence. The rabid, contorted, anguished performance ATJ gives in order to convey this all physically is the finest work he\u2019s ever done as an actor. Eggers (and co-writer Sjon) proceed to send him on a number of detours meant to distract from the fate he's already sealed for himself: his attempt to have a normal primitive daily peasant life with Lily Rose-Depp\u2019s cleft-lipped \u201cWoman\u201d and their children, his memories of the religious/sexual childhood trauma + occultism/satanism that made him the way he is, his ironic recruitment into (an apparently documented) king-commanded campaign to systematically eliminate the wolves terrorizing all of England\u2019s sheep population led by Willem Dafoe\u2019s \u201cOld Hunter\u201d. Each collapsing into the other in this hypnotically drab, slow-burn feel-bad fashion that feels like the predestined parade of vile sights, sounds and smells will never end. And yet despite all the sexual violence, rotten corpses, various body fluids/dismemberments, none of it comes across as suffering for the sake of it, but from a place of sincerely felt agony. An attempt to go into the dark, hellish woods and make sense of how we have born witness to and inflicted these horrors on each other throughout history, and then dressed them in myths about ancient, supernatural evils as both a heightened storytelling method and a form of coping mechanism.\nAll of this ultimately leading to what has to be the most ruthlessly bleak and appalling endings a movie that cost this much money and played on this many screens has ever had. One that shares an ambiguously supernatural perspective on this legend as seen in Lucas Cranach\u2019s \u201c\nThe Werewolf or the Cannibal\n\u201d and refuses to allow its monster fable to be a clean out for the self-loathing horrors of man.\nNayman\n\u2019s comparison to\nKill List\nis a spot on for literal reasons, but also in the sense that I haven\u2019t seen a movie in some time that replicates its specific vibe of feeling a little too graphic and sadistic for an arthouse crowd, a little too patient and pretentious for a genre crowd, yet in this perfect middle ground of miserable and symbolic that I personally find very upsetting and affecting.",
+    "review_text": "\u201cTo Love is to Suffre,\u201d or\nHard to be a Dog\n. As someone who has at times been suspicious of Robert Eggers\u2019 obsessively historically researched Ye Olde myths brand of folk-horror as gorgeous aesthetic fetish objects first (with impeccably handcrafted production/costume design and monochromatic, silent-era inspired film photography), whatever else second\u2026 the early, word-of-mouth \u201cextreme cinema\u201d allegations surrounding this one piqued my curiosity and rose it to appointment Christmas Eve viewing. And honestly? I think it might be the most impressed I\u2019ve been with him.\nEggers\u2019 fealty to old-fashioned horror stories means his take on\nThe Wolf Man\nis more tragic character transformation melodrama at heart than supernatural creature feature, but unlike the classiness you might find in a 1940s Lon Chaney Jr. Universal production (or from a film where actors spew Middle English at one another like it\u2019s Shakespeare), Egger\u2019s equal fealty to medieval history environments and a rigorous formal control/tonal darkness/unflinching approach to such grim subject matter (\u00e0 la idk\nCome and See\n, or\nThe Devil\n) means this is about as depraved and filthy feeling a take on this material that\u2019s ever been attempted, if not exactly the graphic \u201ctorture/misery porn\u201d some are declaring. The highly touted commitment to the grimy immersion of dragging us through all the ground-level mud and blood (with some assists by vomit, snot, piss and shit!) is certainly accurate, but even more shocking than any of the unpleasant, uncomfortable defiling done to its deformed, disabled peasants is the legitimate dread and despair with which it is deliberately doled out. There will be some I think disappointed that this doesn\u2019t really operate all that much like a \u201cfun\u201d or satisfying monster movie, with the transformations and creature FX setpieces often obscured by distance, framing or shadows, and (for narrative reasons) formally constructed like these short moody bursts of subjective, disorienting blackout nightmares that we are shown the brutal aftermaths of the next morning. Personally I was really taken with how this sidesteps some of the usual lore and structure and tension for this feeling of a doomed infection that\u2019s already taken hold.\nAaron Taylor-Johnson\u2019s \u201cMan\u201d is butt ass naked, feral and mute right from the opening frame, having already angrily chosen to make a Faustian bargain to inflict vengeful violence on a perverted, corrupt world of man and damned himself to a tortured, loveless existence. The rabid, contorted, anguished performance ATJ gives in order to convey this all physically is the finest work he\u2019s ever done as an actor. Eggers (and co-writer Sjon) proceed to send him on a number of detours meant to distract from the fate he's already sealed for himself: his attempt to have a normal primitive daily peasant life with Lily Rose-Depp\u2019s cleft-lipped \u201cWoman\u201d and their children, his memories of the religious/sexual childhood trauma + occultism/satanism that made him the way he is, his ironic recruitment into (an apparently documented) king-commanded campaign to systematically eliminate the wolves terrorizing all of England\u2019s sheep population led by Willem Dafoe\u2019s \u201cOld Hunter\u201d. Each collapsing into the other in this hypnotically drab, slow-burn feel-bad fashion that feels like the predestined parade of vile sights, sounds and smells will never end. And yet despite all the sexual violence, rotten corpses, various body fluids/dismemberments, none of it comes across as suffering for the sake of it, but from a place of sincerely felt agony. An attempt to go into the dark, hellish woods and make sense of how we have born witness to and inflicted these horrors on each other throughout history, and then dressed them in myths about ancient, supernatural evils as both a heightened storytelling method and a form of coping mechanism.\nAll of this ultimately leading to what has to be the most ruthlessly bleak and appalling endings a movie that cost this much money and played on this many screens has ever had. One that shares an ambiguously supernatural perspective on this legend as seen in Lucas Cranach\u2019s \u201c\nThe Werewolf or the Cannibal\n\u201d and refuses to allow its monster fable to be a clean out for the self-loathing horrors of man.\nNayman\n\u2019s comparison to\nKill List\nis a spot on for literal reasons, but also in the sense that I haven\u2019t seen a movie in some time that replicates its specific vibe of feeling a little too graphic and sadistic for an arthouse crowd, a little too patient and pretentious for a genre crowd, yet in this perfect middle ground of miserable and symbolic that I personally find very upsetting and affecting.\nFull discussion on my podcast SLEAZOIDS here\n.",
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/3/0/1/6/2/2/1301622-werwulf-0-600-0-900-crop.jpg?v=4e6ed23ff0"
   },
   {

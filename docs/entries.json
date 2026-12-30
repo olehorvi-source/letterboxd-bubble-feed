@@ -1,5 +1,41 @@
 [
   {
+    "id": "guid:letterboxd-watch-1666057339",
+    "guid": "letterboxd-watch-1666057339",
+    "username": "BrianDuffield",
+    "critic_tier": "secondary",
+    "creator_display_name": "Brian Duffield",
+    "film_title": "The Social Reckoning",
+    "film_year": 2026,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/brianduffield/film/the-social-reckoning/",
+    "watched_date": "2026-12-29",
+    "publication_date": "2026-12-30",
+    "rating": null,
+    "liked": null,
+    "rewatch": false,
+    "review_text": null,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/1/1/6/4/6/6/9/1164669-the-social-reckoning-0-600-0-900-crop.jpg?v=e880229a7f"
+  },
+  {
+    "id": "guid:letterboxd-watch-1665927764",
+    "guid": "letterboxd-watch-1665927764",
+    "username": "riotglasses",
+    "critic_tier": "secondary",
+    "creator_display_name": "jourdain searles",
+    "film_title": "The King of Kong: A Fistful of Quarters",
+    "film_year": 2007,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/riotglasses/film/the-king-of-kong-a-fistful-of-quarters/",
+    "watched_date": "2026-12-29",
+    "publication_date": "2026-12-30",
+    "rating": null,
+    "liked": null,
+    "rewatch": false,
+    "review_text": null,
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/3/4/5/3/43453-the-king-of-kong-a-fistful-of-quarters-0-600-0-900-crop.jpg?v=bd4e42146b"
+  },
+  {
     "id": "guid:letterboxd-watch-1665730927",
     "guid": "letterboxd-watch-1665730927",
     "username": "riotglasses",
@@ -52,6 +88,24 @@
     "rewatch": false,
     "review_text": null,
     "poster_url": "https://a.ltrbxd.com/resized/film-poster/2/5/3/8/8/25388-to-joy-0-600-0-900-crop.jpg?v=df9d05416d"
+  },
+  {
+    "id": "guid:letterboxd-review-1665840709",
+    "guid": "letterboxd-review-1665840709",
+    "username": "jlalibs",
+    "critic_tier": "primary",
+    "creator_display_name": "Justin LaLiberty",
+    "film_title": "Cradle 2 the Grave",
+    "film_year": 2003,
+    "tmdb_movie_id": null,
+    "letterboxd_entry_url": "https://letterboxd.com/jlalibs/film/cradle-2-the-grave/1/",
+    "watched_date": "2026-12-29",
+    "publication_date": "2026-12-30",
+    "rating": 3.0,
+    "liked": null,
+    "rewatch": true,
+    "review_text": "admirably unsubtle, the type of movie where DMX, like five minutes in, turns to another character and says \u201cX marks the spot\u201d with a straight face",
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/4/6/0/5/1/46051-cradle-2-the-grave-0-600-0-900-crop.jpg?v=f061b5ea44"
   },
   {
     "id": "guid:letterboxd-review-1665643650",
@@ -56696,7 +56750,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "I somewhat arbitrarily define feature-length as 45 minutes or longer. (Rounded up 11 seconds, in the case of\nChime.\n)\nAverage films seen per year (that I\u2019ve been alive): 170\nDigger\nWerwulf\nDune: Part Three\nStar Trek II: The Wrath of Khan\nI Play Rocky\nBlade II\nGetting Any?\nBlue Thunder\nThe Cloud-Capped Star\nThe Big Parade\n...plus 10072 more.\nView the full list on Letterboxd\n.",
+    "review_text": "I somewhat arbitrarily define feature-length as 45 minutes or longer. (Rounded up 11 seconds, in the case of\nChime.\n)\nAverage films seen per year (that I\u2019ve been alive): 170\nJosephine\nDigger\nWerwulf\nDune: Part Three\nStar Trek II: The Wrath of Khan\nI Play Rocky\nBlade II\nGetting Any?\nBlue Thunder\nThe Cloud-Capped Star\n...plus 10073 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {
@@ -58766,7 +58820,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "For randomization purposes. (Though I guess it might also be useful to my Patreon requesters.)\n10\n101 Reykjavik\nThe 13th Warrior\n18 Again!\n1900\n1969\n200 Cigarettes\n20,000 Leagues Under the Sea\n2010: The Year We Make Contact\nThe 24 Hour Woman\n...plus 2402 more.\nView the full list on Letterboxd\n.",
+    "review_text": "For randomization purposes. (Though I guess it might also be useful to my Patreon requesters.)\n10\n101 Reykjavik\nThe 13th Warrior\n18 Again!\n1900\n1969\n200 Cigarettes\n20,000 Leagues Under the Sea\n2010: The Year We Make Contact\nThe 24 Hour Woman\n...plus 2401 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {
@@ -64976,7 +65030,7 @@
     "rating": null,
     "liked": null,
     "rewatch": null,
-    "review_text": "10 to Midnight\n101 Reykjavik\n15 Minutes\n1941\n28 Years Later\n28 Years Later: The Bone Temple\n3 from Hell\n300\n3000 Miles to Graceland\n31\n...plus 2137 more.\nView the full list on Letterboxd\n.",
+    "review_text": "10 to Midnight\n101 Reykjavik\n15 Minutes\n1941\n28 Years Later\n28 Years Later: The Bone Temple\n3 from Hell\n300\n3000 Miles to Graceland\n31\n...plus 2138 more.\nView the full list on Letterboxd\n.",
     "poster_url": null
   },
   {
